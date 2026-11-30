@@ -1792,17 +1792,17 @@ function capSheet(kind){
 }
 function capFeed(done){
   var back=document.querySelector('.navbtn.active'), backTab=back&&back.dataset.tab, steps=[["bcap","capDFile","dlo"],["bcapa","capAFile","ag"]];
-  function step(k){ if(k>=steps.length){ var nb=backTab&&document.querySelector('.navbtn[data-tab="'+backTab+'"]'); if(nb) nb.click(); try{ localStorage.setItem("srDemoCap2","1"); }catch(e){} if(done) setTimeout(done,300); return; }
+  function step(k){ if(k>=steps.length){ var nb=backTab&&document.querySelector('.navbtn[data-tab="'+backTab+'"]'); if(nb) nb.click(); try{ localStorage.setItem("srDemoCap3","1"); }catch(e){} if(done) setTimeout(done,300); return; }
     var st=steps[k], nav=document.querySelector('.navbtn[data-tab="'+st[0]+'"]'); if(nav) nav.click();
     setTimeout(function(){ var inp=document.getElementById(st[1]); if(!inp){ step(k+1); return; } var dt=new DataTransfer(); dt.items.add(capSheet(st[2])); inp.files=dt.files; inp.dispatchEvent(new Event("change",{bubbles:true})); setTimeout(function(){ step(k+1); },1500); },700); }
   step(0);
 }
-function capFirst(next){ var have=false; try{ have=localStorage.getItem("srDemoCap2")==="1"; }catch(e){} if(have){ next(); return; } capFeed(next); }
+function capFirst(next){ var have=false; try{ have=localStorage.getItem("srDemoCap3")==="1"; }catch(e){} if(have){ next(); return; } capFeed(next); }
 ribbon("Sample data only. Every buyer, supplier, agent, PO, price and capacity figure is made up, over about three seasons a year back and forward. Your filters and imports stay in this browser.",
   [["Load sample DD","Build the made-up Main DD export and capacity files again and import them",function(){ capFeed(feed); }],
    ["Download sample DD","Download the same made-up DD export as .xlsx",function(){ download(ddFile()); }],
    ["Download sample capacity","Download the two made-up capacity files as .xlsx",function(){ download(capSheet("dlo")); setTimeout(function(){ download(capSheet("ag")); },800); }],
-   ["Reset demo","Delete this browser's demo data and start again",function(){ resetDb("lpp_bd_sourcing_review"); }]],
+   ["Reset demo","Delete this browser's demo data and start again",function(){ resetDb("bd_sourcing_review"); }]],
   "bd-sourcing-review", function(){ setTimeout(firstVisit, 1500); });
 })();
 </script>
@@ -2268,7 +2268,7 @@ function cfStyle(sheet,rowIdx,ci){
   if(L.writeFile){ const w=L.writeFile; L.writeFile=(wb,fn,o)=>w(wb,fn,Object.assign({compression:true},o||{})); }
   if(L.write){ const w=L.write; L.write=(wb,o)=>w(wb,Object.assign({compression:true},o||{})); } });
 const SRC_MODE=document.documentElement.dataset.app==='sourcing';
-const DB_NAME=SRC_MODE?'lpp_bd_sourcing_review':'lpp_followup_master', DB_VERSION=2;
+const DB_NAME=SRC_MODE?'bd_sourcing_review':'followup_master', DB_VERSION=2;
 let dbp=null;
 function openDb(){
   if(dbp) return dbp;
