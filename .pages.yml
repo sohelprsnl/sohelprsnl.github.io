@@ -219,6 +219,30 @@ content:
         label: Cover image description
         type: string
         description: One line for screen readers and search engines
+      - name: video_url
+        label: Video link (optional)
+        type: string
+        description: Main YouTube video. Adds a second button, for example https://youtu.be/...
+      - name: video_label
+        label: Video button text
+        type: string
+        description: For example, Watch in 4K on YouTube
+      - name: video2_url
+        label: Second video link (optional)
+        type: string
+        description: For example, the YouTube Short
+      - name: video2_label
+        label: Second video button text
+        type: string
+        description: For example, Watch the 90-second Short
+      - name: video_cover
+        label: Video thumbnail (optional)
+        type: image
+        description: 1280 x 720. When set together with the video link, it replaces the cover and opens the video when clicked.
+      - name: video_badge
+        label: Video thumbnail badge
+        type: string
+        description: Small label on the thumbnail, for example 1:30 · 4K
       - name: accent
         label: Colour accent
         type: select
