@@ -217,6 +217,7 @@ section.dark .lede { color: #aab8d0; }
 .card p { font-size: .93rem; color: var(--text-muted); }
 .card .more { display: inline-block; margin-top: 14px; color: var(--text-strong); font-weight: 600; font-size: .88rem; text-decoration: none; }
 .card .more:hover { color: var(--gold-text); }
+.card .more:not(:last-child) { margin-right: 22px; }
 .article-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
 .article-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
 .article-card .tag { align-self: flex-start; background: var(--chip-bg); color: var(--gold-text); font-size: .72rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 4px 12px; border-radius: 99px; margin-bottom: 11px; }
