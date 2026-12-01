@@ -244,7 +244,19 @@ def project_card(pr):
     pid = str(pr.get("id") or "").strip()
     id_attr = f' id="{attr(pid)}"' if pid else ""
     lines = [f'      <article class="{cls}"{id_attr}>']
-    if cover:
+    vcover = str(pr.get("video_cover") or "").strip()
+    vurl0 = str(pr.get("video_url") or "").strip()
+    if vcover and vurl0:
+        cls = f'card {pr["accent"]} has-cover reveal'
+        lines[0] = f'      <article class="{cls}"{id_attr}>'
+        badge = str(pr.get("video_badge") or "").strip()
+        lines.append(f'        <a class="cover-video" href="{attr(vurl0)}"{link_target(vurl0)} '
+                     f'aria-label="{attr("Watch the video: " + pr["title"])}">'
+                     f'<img loading="lazy" decoding="async" width="1280" height="720" src="{attr(vcover)}" '
+                     f'alt="{attr(pr.get("cover_alt") or pr["title"])}">'
+                     f'<span class="play" aria-hidden="true"></span>'
+                     + (f'<span class="badge">{esc(badge)}</span>' if badge else "") + '</a>')
+    elif cover:
         lines.append(f'        <img class="cover" loading="lazy" decoding="async" width="1200" height="630" '
                      f'src="{attr(cover)}" alt="{attr(pr.get("cover_alt") or pr["title"])}">')
     lines += [
@@ -269,6 +281,11 @@ def project_card(pr):
         lines.append(f'        <a class="more more-video" href="{attr(vurl)}"{link_target(vurl)}>{esc(vlabel)} &rarr;</a>')
     elif vurl or vlabel:
         raise DataError(f"{pr['_where']}: fill both video button text and video link, or leave both empty")
+    v2url, v2label = str(pr.get("video2_url") or "").strip(), str(pr.get("video2_label") or "").strip()
+    if v2url and v2label:
+        lines.append(f'        <a class="more more-video" href="{attr(v2url)}"{link_target(v2url)}>{esc(v2label)} &rarr;</a>')
+    elif v2url or v2label:
+        raise DataError(f"{pr['_where']}: fill both second video button text and link, or leave both empty")
     lines.append("      </article>")
     return "\n".join(lines)
 

@@ -213,6 +213,15 @@ section.dark .lede { color: #aab8d0; }
 .card .icon svg { transition: transform .26s var(--ease-out); }
 .card.has-cover { overflow: hidden; }
 .card .cover { display: block; width: calc(100% + 60px); max-width: none; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; margin: -26px -26px 20px; border-bottom: 1px solid var(--border); }
+.card .cover-video { position: relative; display: block; width: calc(100% + 60px); margin: -26px -26px 20px; border-bottom: 1px solid var(--border); overflow: hidden; }
+.card .cover-video img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .5s var(--ease-out, ease); }
+.card .cover-video .play { position: absolute; left: 25%; top: 68%; width: 76px; height: 76px; margin: -38px 0 0 -38px; border-radius: 50%; background: rgba(4, 20, 22, .78); border: 2px solid rgba(255, 255, 255, .85); box-shadow: 0 6px 24px rgba(0, 0, 0, .45); transition: transform .25s var(--ease-out, ease), background .25s; }
+.card .cover-video .play::after { content: ""; position: absolute; left: 30px; top: 22px; border-style: solid; border-width: 16px 0 16px 26px; border-color: transparent transparent transparent #fff; }
+.card .cover-video .badge { position: absolute; right: 12px; bottom: 12px; padding: 4px 10px; border-radius: 6px; background: rgba(0, 0, 0, .78); color: #fff; font-size: .78rem; font-weight: 600; letter-spacing: .02em; }
+.card .cover-video:hover img, .card .cover-video:focus-visible img { transform: scale(1.03); }
+.card .cover-video:hover .play, .card .cover-video:focus-visible .play { transform: scale(1.1); background: #e62117; border-color: #e62117; }
+@media (max-width: 560px) { .card .cover-video .play { width: 56px; height: 56px; margin: -28px 0 0 -28px; } .card .cover-video .play::after { left: 22px; top: 16px; border-width: 12px 0 12px 19px; } }
+@media (prefers-reduced-motion: reduce) { .card .cover-video img, .card .cover-video .play { transition: none; } }
 .card h3 { font-size: 1.12rem; margin-bottom: 10px; color: var(--text-strong); }
 .card p { font-size: .93rem; color: var(--text-muted); }
 .card .more { display: inline-block; margin-top: 14px; color: var(--text-strong); font-weight: 600; font-size: .88rem; text-decoration: none; }
@@ -656,7 +665,7 @@ nav.main .links a.active::after { transform: scaleX(1); }
   /* Card covers are full-bleed, so their negative margin must track the
      card padding, which drops on small screens. */
   .card { padding: 22px 20px; }
-  .card .cover { width: calc(100% + 40px); margin: -22px -20px 18px; }
+  .card .cover, .card .cover-video { width: calc(100% + 40px); margin: -22px -20px 18px; }
   .res { padding: 20px 18px; }
   .pull { font-size: 1.18rem; padding-left: 20px; }
   h2.title { font-size: clamp(1.45rem, 6vw, 1.9rem); }
@@ -669,7 +678,7 @@ nav.main .links a.active::after { transform: scaleX(1); }
   body { font-size: 16px; }
   .container { padding-left: max(18px, env(safe-area-inset-left)); padding-right: max(18px, env(safe-area-inset-right)); }
   .card { padding: 20px 17px; }
-  .card .cover { width: calc(100% + 34px); margin: -20px -17px 16px; }
+  .card .cover, .card .cover-video { width: calc(100% + 34px); margin: -20px -17px 16px; }
   .hero-photo img { width: 150px; height: 174px; }
   .cta-row { width: 100%; }
   .cta-row .btn { width: 100%; }

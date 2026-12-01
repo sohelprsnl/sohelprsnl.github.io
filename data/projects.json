@@ -55,7 +55,7 @@
     "id": "follow-up-master",
     "accent": "a-ops",
     "cover": "assets/card-tool-follow-up-master.jpg",
-    "cover_alt": "Cover card for Follow-Up Master: Excel-style grid, live formulas, DD import, buyer status emails",
+    "cover_alt": "Follow-Up Master demo video thumbnail: One import. Chart done. Click to watch on YouTube",
     "title": "Follow-Up Master: Production Follow-Up for Merchandising",
     "meta": "Sep to Nov 2026 · LPP S.A. · Windows desktop app",
     "intro": "Every week the production follow-up chart was rebuilt by hand in Excel from the main order export, and the weekly status emails to each buyer were typed out one by one. I built Follow-Up Master to hold the chart as a live app: the same 42 columns, the same formulas, with the import, the checks and the buyer emails built in.",
@@ -74,7 +74,12 @@
     ],
     "footnote": "Packaged as a Windows installer (v1.2.36). Runs offline, needs no admin rights and uploads no data. In daily use on a real order book. Every change is tested in the browser with the real data before it is built into the installer. The LPP BD review pages now live in their own app, BD Sourcing Review.",
     "link_label": "Try the demo",
-    "link_url": "tools/production-follow-up-master.html"
+    "link_url": "tools/production-follow-up-master.html",
+    "video_cover": "assets/video-follow-up-master.jpg",
+    "video_url": "https://youtu.be/QdkpHVHvikk",
+    "video_label": "Watch the 1:30 demo in 4K on YouTube",
+    "video2_url": "https://youtube.com/shorts/cd_gQkdFVuk",
+    "video2_label": "Watch the Short (vertical)"
   },
   {
     "section": "tools",
