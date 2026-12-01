@@ -22,7 +22,9 @@
     ],
     "footnote": "Packaged as a Windows installer (v1.1.25, Windows 10 and 11, 64-bit), updated to Electron 45. Runs offline, needs no admin rights and uploads no data. The same page also opens in a browser. The demo uses made-up buyers, suppliers, agents, prices and capacity over about three years of seasons.",
     "link_label": "Try the demo",
-    "link_url": "tools/bd-sourcing-review.html"
+    "link_url": "tools/bd-sourcing-review.html",
+    "video_label": "Watch the demo video on YouTube",
+    "video_url": "https://youtube.com/shorts/8x-oQf3jMns"
   },
   {
     "section": "tools",
