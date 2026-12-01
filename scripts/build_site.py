@@ -264,6 +264,11 @@ def project_card(pr):
         lines.append(f'        <a class="more" href="{attr(url)}"{link_target(url)}>{esc(label)} &rarr;</a>')
     elif url or label:
         raise DataError(f"{pr['_where']}: fill both button text and link, or leave both empty")
+    vurl, vlabel = str(pr.get("video_url") or "").strip(), str(pr.get("video_label") or "").strip()
+    if vurl and vlabel:
+        lines.append(f'        <a class="more more-video" href="{attr(vurl)}"{link_target(vurl)}>{esc(vlabel)} &rarr;</a>')
+    elif vurl or vlabel:
+        raise DataError(f"{pr['_where']}: fill both video button text and video link, or leave both empty")
     lines.append("      </article>")
     return "\n".join(lines)
 
