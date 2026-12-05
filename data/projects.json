@@ -49,7 +49,7 @@
       "Prepares the seasonal development chart request for each supplier as an Outlook draft, with the supplier's own rows in Excel, a dashboard PDF and a dashboard PowerPoint attached. Nothing is sent from the app.",
       "Reports in PDF, PowerPoint and Excel with one design, sized to fit the page. Snapshots before every import, bulk change and delete, with backup and restore to one file. Light and dark themes."
     ],
-    "footnote": "Packaged as a Windows installer (v1.0.12). Runs offline, needs no admin rights and uploads no data. The same page also opens in a browser. The demo uses made-up suppliers, buyers, models and dates.",
+    "footnote": "Packaged as a Windows installer (v1.1.2). Runs offline, needs no admin rights and uploads no data. The same page also opens in a browser. The demo uses made-up suppliers, buyers, models and dates.",
     "link_label": "Try the demo",
     "link_url": "tools/development-follow-up-master.html"
   },
