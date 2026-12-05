@@ -482,7 +482,7 @@ footer a:focus-visible,
 @media (min-width: 761px) and (max-width: 1024px) {
   .container { padding: 0 24px; }
   nav.main .links a { margin-left: 16px; font-size: .84rem; }
-  /* 9 menu items since the Projects page: keep the name on one line and tighten the links. */
+  /* 8 menu items: keep the name on one line and tighten the links. */
   nav.main .brand { white-space: nowrap; flex-shrink: 0; margin-right: 12px; }
   nav.main .links a { margin-left: 12px; font-size: .8rem; line-height: 1.25; }
   .hero .container { gap: 34px; padding-top: 48px; padding-bottom: 52px; }
