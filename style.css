@@ -482,7 +482,7 @@ footer a:focus-visible,
 @media (min-width: 761px) and (max-width: 1024px) {
   .container { padding: 0 24px; }
   nav.main .links a { margin-left: 16px; font-size: .84rem; }
-  /* 8 menu items: keep the name on one line and tighten the links. */
+  /* 7 menu items: keep the name on one line and tighten the links. */
   nav.main .brand { white-space: nowrap; flex-shrink: 0; margin-right: 12px; }
   nav.main .links a { margin-left: 12px; font-size: .8rem; line-height: 1.25; }
   .hero .container { gap: 34px; padding-top: 48px; padding-bottom: 52px; }
@@ -1202,3 +1202,10 @@ h4.rsub {
   .honor:hover .honor-shine { animation: honor-shine 1.4s cubic-bezier(.2,.7,.2,1) 0s 1 both; }
 }
 @keyframes honor-shine { from { transform: skewX(-20deg) translateX(0); } to { transform: skewX(-20deg) translateX(150px); } }
+
+/* Writing: one menu item, two pages (newsletter and publications) */
+.writing-tabs-wrap { flex: 0 0 100%; display: flex; justify-content: center; margin-bottom: -22px; }
+.writing-tabs { display: flex; justify-content: center; gap: 6px; margin: 0; padding: 5px; width: max-content; border: 1px solid rgba(255,255,255,.16); border-radius: 999px; background: rgba(255,255,255,.05); }
+.writing-tabs a { padding: 8px 20px; border-radius: 999px; font-size: .88rem; font-weight: 600; color: rgba(255,255,255,.78); text-decoration: none; }
+.writing-tabs a:hover { color: #fff; background: rgba(255,255,255,.08); }
+.writing-tabs a[aria-current="page"] { color: var(--ink); background: var(--gold-soft); }
