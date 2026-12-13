@@ -55,7 +55,9 @@
     "link_url": "tools/development-follow-up-master.html",
     "video_cover": "assets/video-development-sample-follow-up.jpg",
     "video_url": "https://youtu.be/u3QhnLRbsD0",
-    "video_label": "Watch the 1:59 demo in 4K on YouTube"
+    "video_label": "Watch the 1:59 demo in 4K on YouTube",
+    "video2_url": "https://youtube.com/shorts/cr6CLLINbk4",
+    "video2_label": "Watch the Short (vertical)"
   },
   {
     "section": "tools",
