@@ -6,12 +6,12 @@
 <meta name="robots" content="noindex, nofollow">
 <title>BD Sourcing Review: Orders, Seasons and Capacity</title>
 <link rel="canonical" href="https://sohelprsnl.com/tools/bd-sourcing-review.html">
-<meta name="description" content="Every order in the Main DD, Dhaka Liaison Office (DLO) and agents: volume, median FOB, season trends, DLO department suppliers by product type and gender, supplier, agent and buyer scorecards, cancelled orders, and DLO and agent capacity analysis, with PDF, PowerPoint and Excel export. Demo with made-up data.">
+<meta name="description" content="Every order in the Main DD, Demo Sourcing Office (DLO) and agents: volume, median FOB, season trends, DLO department suppliers by product type and gender, supplier, agent and buyer scorecards, cancelled orders, and DLO and agent capacity analysis, with PDF, PowerPoint and Excel export. Demo with made-up data.">
 <meta name="author" content="Md. Sohel Rana">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RMG Xpress Insights by Sohel">
 <meta property="og:title" content="BD Sourcing Review: Orders, Seasons and Capacity">
-<meta property="og:description" content="Every order in the Main DD, Dhaka Liaison Office (DLO) and agents: volume, median FOB, season trends, DLO department suppliers by product type and gender, supplier, agent and buyer scorecards, cancelled orders, and DLO and agent capacity analysis, with PDF, PowerPoint and Excel export. Demo with made-up data.">
+<meta property="og:description" content="Every order in the Main DD, Demo Sourcing Office (DLO) and agents: volume, median FOB, season trends, DLO department suppliers by product type and gender, supplier, agent and buyer scorecards, cancelled orders, and DLO and agent capacity analysis, with PDF, PowerPoint and Excel export. Demo with made-up data.">
 <meta property="og:url" content="https://sohelprsnl.com/tools/bd-sourcing-review.html">
 <meta property="og:image" content="https://sohelprsnl.com/assets/card-tool-sourcing-review.jpg">
 <meta property="og:image:width" content="1200">
@@ -6907,7 +6907,7 @@ function scHTML(D, anon){
   const totRow=(rows,label,extra)=>{ const t=rows.reduce((a,r)=>({po:a.po+r.po,qty:a.qty+r.qty,val:a.val+r.val,pq:a.pq+r.pq,dqty:a.dqty+r.dqty}),{po:0,qty:0,val:0,pq:0,dqty:0}); return `<tr class="tot"><td>${label}</td>${extra||''}<td class="n">${t.po.toLocaleString()}</td><td class="n">${scQty(t.qty)}</td><td class="n">${t.val?scMoney(t.val):''}</td><td class="n">${t.pq?scPrice(t.val/t.pq):''}</td><td class="n">${t.qty?Math.round(t.dqty/t.qty*100)+'%':''}</td></tr>`; };
   const std=(rows,first)=>rows.map(r=>tr([[esc(first(r))],[r.po.toLocaleString(),1],[scQty(r.qty),1],[r.val?scMoney(r.val):'',1],[scPrice(r.avg),1],[sh(r),1]]));
   const stdHead=lab=>[[lab],['POs',1],['Qty (pcs)',1],['FOB value',1],['Avg FOB',1],['DLO %',1]];
-  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">Supplier Scorecard · BD sourcing review</div><h2>${esc(D.sup)}</h2><div>${F.map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Dhaka Liaison Office<br>Source: Main DD ${esc(meta.fileName||'')}${meta.uploadedAt?'<br>DD imported '+esc(fmtDT(meta.uploadedAt)):''}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
+  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">Supplier Scorecard · BD sourcing review</div><h2>${esc(D.sup)}</h2><div>${F.map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Demo Sourcing Office<br>Source: Main DD ${esc(meta.fileName||'')}${meta.uploadedAt?'<br>DD imported '+esc(fmtDT(meta.uploadedAt)):''}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
   const K=[[H.po.toLocaleString(),'Order lines (POs)'],[scQty(H.qty),'Order quantity (pcs)'],[H.val?scMoney(H.val):'–','FOB value (USD)'],[H.avg!=null?scPrice(H.avg):'–','Average FOB, qty-weighted'],[dl+'%','Through Dhaka Office (qty)'],[D.buyers,'Buyers'],[D.seasons,'Seasons'],[D.factories,'Factories']];
   h+=`<div class="sc-kpis">${K.map((k,i)=>`<div class="sc-k" style="--c:${i===4?(dl>=50?SCP.g:SCP.amb):SC_KC[i]}"><div class="v">${k[0]}</div><div class="l">${k[1]}</div></div>`).join('')}</div>`;
   /* volume by season + who brings the orders */
@@ -6949,7 +6949,7 @@ function scHTML(D, anon){
       tr([['Running orders (POs / qty)'],[C.runPO+' / '+scQty(C.runQty),1]]), tr([['Shipped orders (POs / qty)'],[C.shpPO+' / '+scQty(C.shpQty),1]]),
       tr([['Shipped Quantity typed in column AQ'],[C.aqRows? scQty(C.aq)+' pcs on '+C.aqRows+' PO(s)' : 'not filled yet',1]]),
       tr([['On-time (Punctuality column)'],[C.rated? Math.round(C.ontime/C.rated*100)+'% ('+C.ontime+' of '+C.rated+' rated)' : 'no rated shipments',1]])]) : '<div class="sc-note">None of my chart orders are at this supplier.</div>')+'<div class="sc-note">Only my own orders. The DD has no delivery performance or actual shipped quantity for the rest.</div>'))+`</div>`;
-  h+=`<div class="sc-foot"><span>Supplier Scorecard · ${esc(D.sup)}</span><span>Dhaka Liaison Office · ${fmtDate(todaySerial(),'dd-mmm-yy')}</span></div>`;
+  h+=`<div class="sc-foot"><span>Supplier Scorecard · ${esc(D.sup)}</span><span>Demo Sourcing Office · ${fmtDate(todaySerial(),'dd-mmm-yy')}</span></div>`;
   return h;
 }
 function renderSC(){
@@ -7001,12 +7001,12 @@ function scPpt(){
   const D=SC.last; if(!D){ toast('Choose a supplier first.'); return; }
   if(!window.PptxGenJS){ toast('The PowerPoint library is missing from this page.'); return; }
   const anon=SC.anon, nm=scName(D,anon), meta=DVA_BD.meta||{}, F=scFilterTxt().join('   ·   ');
-  const p=new PptxGenJS(); p.layout='LAYOUT_WIDE'; p.title=scFileBase(); p.company='Dhaka Liaison Office';
+  const p=new PptxGenJS(); p.layout='LAYOUT_WIDE'; p.title=scFileBase(); p.company='Demo Sourcing Office';
   const G='1F6B45', GD='0F3D27', G2='2E8B57', T='0E7490', I='4338CA', A='D97706', R='B42318', SL='334155', M='64748B', FONT='Calibri';
   p.defineSlideMaster({ title:'SC', background:{color:'FFFFFF'}, objects:[
     {rect:{x:0,y:0,w:13.333,h:0.12,fill:{color:G}}},
     {rect:{x:0,y:7.2,w:13.333,h:0.3,fill:{color:'F1F5F9'}}},
-    {text:{text:'Supplier Scorecard  ·  '+D.sup+'  ·  Dhaka Liaison Office  ·  Source: Main DD '+(meta.fileName||''),options:{x:0.5,y:7.2,w:10.5,h:0.3,fontSize:9,color:M,fontFace:FONT}}}],
+    {text:{text:'Supplier Scorecard  ·  '+D.sup+'  ·  Demo Sourcing Office  ·  Source: Main DD '+(meta.fileName||''),options:{x:0.5,y:7.2,w:10.5,h:0.3,fontSize:9,color:M,fontFace:FONT}}}],
     slideNumber:{x:12.4,y:7.2,w:0.6,h:0.3,fontSize:9,color:M,fontFace:FONT} });
   const head=(s,title,sub,c)=>{ s.addShape(p.ShapeType.rect,{x:0.5,y:0.42,w:0.09,h:0.52,fill:{color:c||G},line:{color:c||G}}); s.addText(title,{x:0.72,y:0.32,w:12,h:0.5,fontSize:24,bold:true,color:'0F172A',fontFace:FONT}); s.addText(sub||F,{x:0.72,y:0.8,w:12,h:0.3,fontSize:11,color:M,fontFace:FONT}); };
   const tblOpts=(c)=>({fontSize:10,fontFace:FONT,border:{type:'solid',pt:0.5,color:'E2E8F0'},valign:'middle',rowH:0.3,autoPage:false});
@@ -7022,7 +7022,7 @@ function scPpt(){
     s.addText(D.sup,{x:1.15,y:2.5,w:9.5,h:1.1,fontSize:38,bold:true,color:'FFFFFF',fontFace:FONT,fit:'shrink'});
     s.addText(F,{x:1.15,y:3.6,w:9.5,h:0.45,fontSize:13,color:'D1FAE5',fontFace:FONT});
     s.addText([{text:H.po.toLocaleString()+' POs',options:{bold:true}},{text:'    '+scQty(H.qty)+' pcs'},{text:'    '+(H.val?scMoney(H.val):'')+' FOB'},{text:'    '+dl+'% via Dhaka Office'}],{x:1.15,y:4.4,w:10,h:0.4,fontSize:14,color:'FFFFFF',fontFace:FONT});
-    s.addText('Dhaka Liaison Office  ·  BD sourcing review  ·  '+fmtDate(todaySerial(),'dd-mmm-yy'),{x:1.15,y:6.6,w:10,h:0.35,fontSize:11,color:'A7F3D0',fontFace:FONT}); }
+    s.addText('Demo Sourcing Office  ·  BD sourcing review  ·  '+fmtDate(todaySerial(),'dd-mmm-yy'),{x:1.15,y:6.6,w:10,h:0.35,fontSize:11,color:'A7F3D0',fontFace:FONT}); }
   /* 2 at a glance */
   { const s=p.addSlide({masterName:'SC'}); head(s,'Business at a glance');
     const K=[[H.po.toLocaleString(),'Order lines (POs)'],[scQty(H.qty),'Order quantity (pcs)'],[H.val?scMoney(H.val):'–','FOB value (USD)'],[H.avg!=null?scPrice(H.avg):'–','Average FOB, qty-weighted'],[dl+'%','Through Dhaka Office (qty)'],[String(D.buyers),'Buyers'],[String(D.seasons),'Seasons'],[String(D.factories),'Factories']];
@@ -7113,7 +7113,7 @@ function rpChips(kind){ const out=[];
   return out; }
 function rpBase(kind){ const ch=rpChips(kind); return rpSafe((rpTitle(kind)+' - '+ch.filter(x=>!/^Measure|^Min sample/.test(x)).join(' - ')).slice(0,140)+' - '+todayISO()); }
 function rpMeta(kind){ const m=(kind==='dva'?DVA:PRC).bd? (DVA_BD.meta||{}) : (DVA_MY.meta||{}); return {file:m.fileName||'', at:m.uploadedAt||''}; }
-function rpBanner(kind, kicker){ const M=rpMeta(kind); return `<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">${esc(kicker)}</div><h2>${esc(rpTitle(kind))}</h2><div>${rpChips(kind).map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Dhaka Liaison Office<br>Source: Main DD ${esc(M.file)}${M.at?'<br>DD imported '+esc(fmtDT(M.at)):''}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`; }
+function rpBanner(kind, kicker){ const M=rpMeta(kind); return `<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">${esc(kicker)}</div><h2>${esc(rpTitle(kind))}</h2><div>${rpChips(kind).map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Demo Sourcing Office<br>Source: Main DD ${esc(M.file)}${M.at?'<br>DD imported '+esc(fmtDT(M.at)):''}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`; }
 function rpPrint(kind, inner){
   const doc=`<!doctype html><html><head><meta charset="utf-8"><title>${esc(rpBase(kind))}</title><style>@page{size:A4 landscape;margin:8mm} html,body{margin:0;background:#fff} body{font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact} ${SC_CSS}</style></head><body><div class="sc">${inner}</div></body></html>`;
   window.__RP__={doc};
@@ -7137,7 +7137,7 @@ function scSvgCols2(items, o){ o=Object.assign({W:1000,H:230,fmt:scQtyK},o||{});
 const rpCard=(title,sub,c,body)=>`<div class="sc-card" style="--c:${c}"><h3><b>${title}</b><span>${sub||''}</span></h3><div class="b">${body}</div></div>`;
 const rpTbl=(head,rows)=>`<table><thead><tr>${head.map(h=>`<th${h[1]?' class="n"':''}>${h[0]}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td${head[i][1]?' class="n"':''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 const rpKpis=K=>`<div class="sc-kpis">${K.map((k,i)=>`<div class="sc-k" style="--c:${k[2]||SC_KC[i%SC_KC.length]}"><div class="v${String(k[0]).length>13?' long':''}" title="${esc(String(k[0]))}">${esc(String(k[0]))}</div><div class="l">${esc(k[1])}</div></div>`).join('')}</div>`;
-const rpFoot=kind=>`<div class="sc-foot"><span>${esc(rpTitle(kind))}</span><span>Dhaka Liaison Office · ${fmtDate(todaySerial(),'dd-mmm-yy')}</span></div>`;
+const rpFoot=kind=>`<div class="sc-foot"><span>${esc(rpTitle(kind))}</span><span>Demo Sourcing Office · ${fmtDate(todaySerial(),'dd-mmm-yy')}</span></div>`;
 
 /* ---------------- Volume ---------------- */
 function rpVolData(){
@@ -7215,10 +7215,10 @@ function prcPdf(){ dvaRefreshSets(); DVA_U=null; if(!dvaUniverse().length){ toas
 
 /* ---------------- PowerPoint (shared look) ---------------- */
 function rpDeck(kind, kicker, coverLine){
-  const p=new PptxGenJS(); p.layout='LAYOUT_WIDE'; p.title=rpBase(kind); p.company='Dhaka Liaison Office';
+  const p=new PptxGenJS(); p.layout='LAYOUT_WIDE'; p.title=rpBase(kind); p.company='Demo Sourcing Office';
   const C={G:'1F6B45',GD:'0F3D27',G2:'2E8B57',T:'0E7490',I:'4338CA',A:'D97706',R:'B42318',SL:'334155',M:'64748B',F:'Calibri'}; const M=rpMeta(kind), chips=rpChips(kind).join('   ·   ');
   p.defineSlideMaster({title:'RP',background:{color:'FFFFFF'},objects:[{rect:{x:0,y:0,w:13.333,h:0.12,fill:{color:C.G}}},{rect:{x:0,y:7.2,w:13.333,h:0.3,fill:{color:'F1F5F9'}}},
-    {text:{text:rpTitle(kind)+'  ·  Dhaka Liaison Office  ·  '+(M.src||'Source: Main DD '+M.file),options:{x:0.5,y:7.2,w:10.5,h:0.3,fontSize:9,color:C.M,fontFace:C.F}}}],slideNumber:{x:12.4,y:7.2,w:0.6,h:0.3,fontSize:9,color:C.M,fontFace:C.F}});
+    {text:{text:rpTitle(kind)+'  ·  Demo Sourcing Office  ·  '+(M.src||'Source: Main DD '+M.file),options:{x:0.5,y:7.2,w:10.5,h:0.3,fontSize:9,color:C.M,fontFace:C.F}}}],slideNumber:{x:12.4,y:7.2,w:0.6,h:0.3,fontSize:9,color:C.M,fontFace:C.F}});
   const s=p.addSlide(); s.background={color:C.GD};
   s.addShape(p.ShapeType.ellipse,{x:9.2,y:-1.6,w:6,h:6,fill:{color:C.G,transparency:35},line:{color:C.G,transparency:100}}); s.addShape(p.ShapeType.ellipse,{x:10.6,y:3.9,w:4.2,h:4.2,fill:{color:C.G2,transparency:55},line:{color:C.G2,transparency:100}});
   s.addShape(p.ShapeType.rect,{x:0.8,y:2.15,w:0.12,h:2.0,fill:{color:C.A},line:{color:C.A}});
@@ -7226,7 +7226,7 @@ function rpDeck(kind, kicker, coverLine){
   s.addText(rpTitle(kind),{x:1.15,y:2.5,w:9.5,h:1.0,fontSize:38,bold:true,color:'FFFFFF',fontFace:C.F,fit:'shrink'});
   s.addText(chips,{x:1.15,y:3.55,w:9.5,h:0.6,fontSize:12.5,color:'D1FAE5',fontFace:C.F,valign:'top'});
   if(coverLine) s.addText(coverLine,{x:1.15,y:4.4,w:10,h:0.4,fontSize:14,color:'FFFFFF',bold:true,fontFace:C.F});
-  s.addText((SRC_MODE? 'BD Sourcing Review: DD · Cancellations · Capacity  ·  ' : '')+'Dhaka Liaison Office  ·  '+fmtDate(todaySerial(),'dd-mmm-yy'),{x:1.15,y:6.6,w:11,h:0.35,fontSize:11,color:'A7F3D0',fontFace:C.F});
+  s.addText((SRC_MODE? 'BD Sourcing Review: DD · Cancellations · Capacity  ·  ' : '')+'Demo Sourcing Office  ·  '+fmtDate(todaySerial(),'dd-mmm-yy'),{x:1.15,y:6.6,w:11,h:0.35,fontSize:11,color:'A7F3D0',fontFace:C.F});
   const D={p,C,
     slide:(title,sub,c)=>{ const s=p.addSlide({masterName:'RP'}); s.addShape(p.ShapeType.rect,{x:0.5,y:0.42,w:0.09,h:0.52,fill:{color:c||C.G},line:{color:c||C.G}}); s.addText(title,{x:0.72,y:0.32,w:12,h:0.5,fontSize:24,bold:true,color:'0F172A',fontFace:C.F}); s.addText(sub||chips,{x:0.72,y:0.8,w:12,h:0.3,fontSize:11,color:C.M,fontFace:C.F}); return s; },
     T:(hdr,rows,c)=>[hdr.map(h=>({text:h[0],options:{bold:true,color:'FFFFFF',fill:{color:c||C.G},align:h[1]?'right':'left'}})), ...rows.map((r,ri)=>r.map((x,ci)=>({text:String(Array.isArray(x)?(x[0]==null?'':x[0]):(x==null?'':x)),options:Object.assign({align:hdr[ci][1]?'right':'left',fill:{color:ri%2?'F8FAFC':'FFFFFF'},color:'0F172A'},Array.isArray(x)?(x[1]||{}):{})})))],
@@ -7423,7 +7423,7 @@ function bnHTML(B, anon, screen){
   const fv=fView(BN.f,{qty:PRC_QTY_LBL}); [['season','Season'],['brand','Brand'],['dept','Dept'],['sub','Subclass'],['band','Price band'],['qty','Qty band']].forEach(([k,l])=>{ if(fv[k]) F.push(l+': '+fv[k]); });
   const card=(t,sub,c,b)=>`<div class="sc-card" style="--c:${c}"><h3><b>${t}</b><span>${sub||''}</span></h3><div class="b">${b}</div></div>`;
   const dot=i=>`<i style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${BN_COL[i%BN_COL.length]};margin-right:6px"></i>`;
-  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">Supplier Price Benchmark · BD sourcing review</div><h2>${esc(B.mainName)}</h2><div>${['against '+B.comps.length+' closest competitor'+(B.comps.length===1?'':'s')].concat(F).map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Dhaka Liaison Office<br>Source: Main DD ${esc(meta.fileName||'')}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
+  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">Supplier Price Benchmark · BD sourcing review</div><h2>${esc(B.mainName)}</h2><div>${['against '+B.comps.length+' closest competitor'+(B.comps.length===1?'':'s')].concat(F).map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Demo Sourcing Office<br>Source: Main DD ${esc(meta.fileName||'')}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
   if(screen) h+=`<div class="sc-card" style="--c:${SCP.sl}"><h3><b>Suppliers compared</b><span>picked automatically: most priced POs in the same brand + subclass + price band</span></h3><div class="b" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">`+
     B.S.map((s,i)=>`<span style="display:inline-flex;align-items:center;gap:6px;border:1px solid #e2e8f0;border-radius:16px;padding:4px 10px;font-size:12px;font-weight:${i?600:800}">${dot(i)}${esc(s)}${i?` <span class="oth">${(B.ranked.find(o=>o.s===s)||{}).cats||0} shared</span><b data-rm="${esc(s)}" title="Remove" style="cursor:pointer;color:#94a3b8;margin-left:2px">×</b>`:' <span class="oth">main</span>'}</span>`).join('')+
     (B.ranked.filter(o=>!B.S.includes(o.s)).length? `<select class="inp" style="max-width:280px" onchange="this.dataset.add=this.value" id="bnAddSel"><option value="">+ add another competitor…</option>${B.ranked.filter(o=>!B.S.includes(o.s)).slice(0,40).map(o=>`<option value="${esc(o.s)}">${esc(o.s)} (${o.cats} shared)</option>`).join('')}</select>` : '')+`<button class="btn sm ghost" id="bnAuto">Auto pick again</button></div></div>`;
@@ -7441,7 +7441,7 @@ function bnHTML(B, anon, screen){
   const catSel= screen? `<select class="inp" id="bnCat" style="max-width:420px">${B.cats.map(c=>`<option value="${esc(c.k)}"${c.k===BN.cat?' selected':''}>${esc(c.k)}</option>`).join('')}</select>` : esc(BN.cat);
   h+=`<div class="sc-stack">${card('Price ladder in one category',catSel+(screen?` <label style="display:inline-flex;gap:5px;align-items:center;font-size:12px;margin-left:10px"><input type="checkbox" id="bnLadAll" ${BN.ladAll?'checked':''}> Show all suppliers</label>`:''),SCP.teal,bnSvgLadder(B,nm))}${card('Season trend in that category',esc(BN.cat),SCP.ind,bnSvgTrend(B,nm))}</div>`;
   h+=card('Context','all non-cancelled POs of each supplier in the DD',SCP.sl, rpTbl([['Supplier'],['POs',1],['Qty (pcs)',1],['FOB value',1],['DLO % (qty)',1],['Seasons',1],['Shared categories',1]], B.ctx.map((c,i)=>[dot(i)+esc(nm(c.s)),c.po.toLocaleString(),scQty(c.qty),c.val?scMoney(c.val):'',c.dl+'%',c.seasons,i?c.cats:B.cats.length])));
-  h+=`<div class="sc-note">Prices in USD from the DD cost_price column. Categories = brand + subclass + price band. A supplier counts in a category with at least ${BN.min} priced POs there. The same category is still not the same garment: fabric, wash and trims differ.${anon?' Competitor names are replaced by Competitor A, B, C; other suppliers by Supplier 1, 2, 3.':''}</div><div class="sc-foot"><span>Supplier Price Benchmark · ${esc(B.mainName)}</span><span>Dhaka Liaison Office · ${fmtDate(todaySerial(),'dd-mmm-yy')}</span></div>`;
+  h+=`<div class="sc-note">Prices in USD from the DD cost_price column. Categories = brand + subclass + price band. A supplier counts in a category with at least ${BN.min} priced POs there. The same category is still not the same garment: fabric, wash and trims differ.${anon?' Competitor names are replaced by Competitor A, B, C; other suppliers by Supplier 1, 2, 3.':''}</div><div class="sc-foot"><span>Supplier Price Benchmark · ${esc(B.mainName)}</span><span>Demo Sourcing Office · ${fmtDate(todaySerial(),'dd-mmm-yy')}</span></div>`;
   return h;
 }
 function renderBN(){
@@ -7632,7 +7632,7 @@ function entHTML(X, screen){ const S=ENT[X.kind], meta=DVA_BD.meta||{}, fv=fView
   const chips=[bdScopeTxt(S.scope)].concat(fv.season?['Season: '+fv.season]:[], fv.brand?['Brand: '+fv.brand]:[], fv.dept?['Dept: '+fv.dept]:[], fv.sub?['Subclass: '+fv.sub]:[]);
   const card=(t,sub,c,b)=>`<div class="sc-card" style="--c:${c}"><h3><b>${t}</b><span>${sub||''}</span></h3><div class="b">${b}</div></div>`;
   const pc=v=>v==null?'':`<span class="${v<=-3?'gch':v>=3?'gdr':''}">${(v>0?'+':'')+v.toFixed(1)}%</span>`;
-  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">${X.kind==='agent'?'Agent scorecard':'Buyer scorecard'} · BD sourcing review</div><h2>${esc(X.name)}</h2><div>${chips.map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Dhaka Liaison Office<br>Source: Main DD ${esc(meta.fileName||'')}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
+  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">${X.kind==='agent'?'Agent scorecard':'Buyer scorecard'} · BD sourcing review</div><h2>${esc(X.name)}</h2><div>${chips.map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Demo Sourcing Office<br>Source: Main DD ${esc(meta.fileName||'')}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
   const kp=(K)=>`<div class="sc-kpis">${K.map(k=>`<div class="sc-k" style="--c:${k[2]}"><div class="v${String(k[0]).length>13?' long':''}">${esc(String(k[0]))}</div><div class="l">${esc(k[1])}</div></div>`).join('')}</div>`;
   if(X.kind==='agent'){ const A=X.A;
     h+=kp([[A.po.toLocaleString(),'POs',SCP.amb],[scQty(A.qty),'Quantity (pcs)',SCP.teal],[A.pq?scMoney(A.val):'–','FOB value (USD)',SCP.ind],[A.avg!=null?scPrice(A.avg):'–','Average FOB, qty-weighted',SCP.sl],
@@ -7656,7 +7656,7 @@ function entHTML(X, screen){ const S=ENT[X.kind], meta=DVA_BD.meta||{}, fv=fView
     h+=card('Categories: DLO against agents','brand + subclass + price band · gap = DLO median against agent median, negative = DLO cheaper · WIN BACK = DLO 3%+ cheaper but under half the POs',SCP.red,
       rpTbl([['Category'],['DLO POs',1],['Agent POs',1],['DLO share',1],['DLO median',1],['Agent median',1],['Gap',1],['Action']], X.cats.slice(0,screen?80:25).map(c=>[esc(c.k),c.dpo.toLocaleString(),c.apo.toLocaleString(),c.share+'%',c.dm!=null?scPrice(c.dm):'',c.am!=null?scPrice(c.am):'',pc(c.gap),tag(c.act)])));
   }
-  h+=`<div class="sc-note">Source: every non-cancelled row of the Main DD. DLO = agent Dhaka Office; Agent = every other agent and direct supplier. A direct-supplier or blank-agent PO goes to the side its supplier mostly works with (more DLO POs = DLO, else Agent/Direct); a Shanghai Office PO is DLO when its supplier works with Dhaka Office, else Agent. Prices in USD from cost_price; a median needs ${ENT_MIN}+ priced POs on a side. The same category is not the same garment: fabric, wash and trims differ.</div><div class="sc-foot"><span>${X.kind==='agent'?'Agent':'Buyer'} Scorecard · ${esc(X.name)}</span><span>Dhaka Liaison Office · ${fmtDate(todaySerial(),'dd-mmm-yy')}</span></div>`;
+  h+=`<div class="sc-note">Source: every non-cancelled row of the Main DD. DLO = agent Dhaka Office; Agent = every other agent and direct supplier. A direct-supplier or blank-agent PO goes to the side its supplier mostly works with (more DLO POs = DLO, else Agent/Direct); a Shanghai Office PO is DLO when its supplier works with Dhaka Office, else Agent. Prices in USD from cost_price; a median needs ${ENT_MIN}+ priced POs on a side. The same category is not the same garment: fabric, wash and trims differ.</div><div class="sc-foot"><span>${X.kind==='agent'?'Agent':'Buyer'} Scorecard · ${esc(X.name)}</span><span>Demo Sourcing Office · ${fmtDate(todaySerial(),'dd-mmm-yy')}</span></div>`;
   return h; }
 function entRender(kind){ entBind(kind); const S=ENT[kind], P=kind==='agent'?'ag':'by', body=document.getElementById(P+'Body'), rows=DVA_BD.rows||[];
   document.querySelectorAll('#'+P+'Scope button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.scope)); { const i=document.getElementById(P+'In'); if(document.activeElement!==i) i.value=S.key; }
@@ -7773,7 +7773,7 @@ function cxHTML(X, screen){ const meta=DVA_BD.meta||{}, fv=fView(CX.f), T=X.T, D
   const card=(t,sub,c,b)=>`<div class="sc-card" style="--c:${c}"><h3><b>${t}</b><span>${sub||''}</span></h3><div class="b">${b}</div></div>`;
   const pc=(v,ref)=> v==null? '' : `<b style="color:${ref!=null&&v>ref*1.25?SCP.red:ref!=null&&v<ref*0.75?SCP.g:'#0f172a'}">${cxP(v)}</b>`;
   const lim=screen?60:20, base=T.pq;
-  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">Cancelled orders · BD sourcing review</div><h2>Cancelled Orders</h2><div>${chips.map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Dhaka Liaison Office<br>Source: Main DD ${esc(meta.fileName||'')}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
+  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">Cancelled orders · BD sourcing review</div><h2>Cancelled Orders</h2><div>${chips.map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Demo Sourcing Office<br>Source: Main DD ${esc(meta.fileName||'')}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
   const K=[[cxP(T.pq),'Cancel % of quantity',SCP.red],[scQty(T.cqty),'Cancelled qty (pcs)',SCP.red],[T.cpo.toLocaleString(),'Cancelled POs ('+cxP(T.pp)+')',SCP.amb],[T.cval?scMoney(T.cval):'–','Cancelled FOB value (USD)',SCP.ind],
     [D.qty?cxP(D.pq):'–','DLO cancel %',SCP.g],[A.qty?cxP(A.pq):'–','Agent/Direct cancel %',SCP.amb],[T.cqty?cxP(T.same/T.cqty*100):'–','Re-ordered at same supplier',SCP.teal],[scQty(T.qty),'Ordered qty, cancelled included',SCP.sl]];
   h+=`<div class="sc-kpis">${K.map(k=>`<div class="sc-k" style="--c:${k[2]}"><div class="v">${esc(String(k[0]))}</div><div class="l">${esc(k[1])}</div></div>`).join('')}</div>`;
@@ -7804,7 +7804,7 @@ function cxHTML(X, screen){ const meta=DVA_BD.meta||{}, fv=fView(CX.f), T=X.T, D
   h+=card('Largest cancelled POs',`top ${Math.min(X.pos.length,screen?40:20)} by quantity · re-ordered = the same style is still on a live PO`,SCP.sl,
     rpTbl([['PO#'],['Buyer'],['Supplier'],['Channel'],['Season'],['Qty (pcs)',1],['FOB value',1],['ETD'],['Re-ordered']],
       X.pos.slice(0,screen?40:20).map(r=>{ const f=cxFob(r), q=Number(r.qty)||0, re=cxRe(r); return [esc(String(r.orderId)),esc(r.buyer||''),esc(r.supplier||''),bdChan(r)==='DLO'?'DLO':'Agent/Direct',esc(r.season||''),q.toLocaleString(),f?scMoney(q*f):'',(isoToSerial(String(r.etd||''))? fmtDate(isoToSerial(String(r.etd)),'dd-mmm-yy') : esc(String(r.etd||''))),`<span style="color:${re==='none'?SCP.red:re==='same'?SCP.g:SCP.amb};font-weight:700">${RL[re]}</span>`]; })));
-  h+=`<div class="sc-note">Source: every row of the Main DD, cancelled rows included. Cancelled = DD status "cancelled"; the DD gives the PO quantity at cancellation but no cancel date and no reason, so a cancellation cannot be put on the supplier, the agent or the buyer from this data alone. Season and ETD are the order's, not the cancel date. Re-ordered = the same style# is still on a PO that is not cancelled. Channel uses the same rule as the other pages: Dhaka Office, or a direct-supplier, blank-agent or Shanghai Office PO whose supplier mostly works with Dhaka Office. Values in USD from cost_price; a unit price above $${CX_FOB_MAX} is treated as a DD typing error and left out of value.</div><div class="sc-foot"><span>Cancelled Orders</span><span>Dhaka Liaison Office</span></div>`;
+  h+=`<div class="sc-note">Source: every row of the Main DD, cancelled rows included. Cancelled = DD status "cancelled"; the DD gives the PO quantity at cancellation but no cancel date and no reason, so a cancellation cannot be put on the supplier, the agent or the buyer from this data alone. Season and ETD are the order's, not the cancel date. Re-ordered = the same style# is still on a PO that is not cancelled. Channel uses the same rule as the other pages: Dhaka Office, or a direct-supplier, blank-agent or Shanghai Office PO whose supplier mostly works with Dhaka Office. Values in USD from cost_price; a unit price above $${CX_FOB_MAX} is treated as a DD typing error and left out of value.</div><div class="sc-foot"><span>Cancelled Orders</span><span>Demo Sourcing Office</span></div>`;
   return h; }
 function cxRender(){ cxBind(); const body=document.getElementById('cxBody'), rows=DVA_BD.rows||[], meta=DVA_BD.meta||{};
   document.querySelectorAll('#cxChan button').forEach(b=>b.classList.toggle('on',b.dataset.v===CX.chan)); document.querySelectorAll('#cxSort button').forEach(b=>b.classList.toggle('on',b.dataset.v===CX.sort));
@@ -8087,7 +8087,7 @@ function dsMatchHTML(X, screen, card){ const W=DS_W[DS.meas], I=DS_CAP.idx||{n:0
     card('Factory units counted under their supplier','in this view: units whose supplier has orders in the filters above · type from the DLO capacity file · own POs moved = in this view · all its orders count under that supplier',SCP.g,u+ua); }
 function dsHTML(X, screen){ const meta=DVA_BD.meta||{}, T=X.T, ml=DS_M[DS.meas];
   const card=(t,sub,c,b)=>`<div class="sc-card" style="--c:${c}"><h3><b>${t}</b><span>${sub||''}</span></h3><div class="b">${b}</div></div>`;
-  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">DLO department suppliers · BD sourcing review</div><h2>DLO Department Suppliers</h2><div>${dsChips().map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Dhaka Liaison Office<br>Source: Main DD ${esc(meta.fileName||'')}<br>Capacity: ${esc((DS_CAP.idx||{}).file||'')}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
+  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">DLO department suppliers · BD sourcing review</div><h2>DLO Department Suppliers</h2><div>${dsChips().map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Demo Sourcing Office<br>Source: Main DD ${esc(meta.fileName||'')}<br>Capacity: ${esc((DS_CAP.idx||{}).file||'')}<br>Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
   const avg=X.depts.length? Math.round(X.depts.reduce((t,o)=>t+o.n,0)/X.depts.length) : 0;
   const K=[[X.sups.length.toLocaleString()+' of '+(DS_CAP.nG||0),'DLO suppliers in view (trading companies as one)',SCP.teal],[scQty(T.q),'Qty (pcs)',SCP.g],[T.po.toLocaleString(),'POs',SCP.amb],[T.v?scMoney(T.v):'–','FOB value (USD)',SCP.ind],
     [String(X.pts.length),'Product types in view',SCP.teal],[String(X.depts.length),'Departments in view',SCP.ind],[String(avg),'Suppliers per department (average)',SCP.sl],[String(X.conc.length),'Departments where one supplier holds 60%+',SCP.red]];
@@ -8418,7 +8418,7 @@ function stKpiList(X){ const F=X.F, P=X.P, PO=X.PO, ml=X.ml, ok=pr=> pr && !pr.n
 function stHTML(X, screen){ const meta=DVA_BD.meta||{}, F=X.F, P=X.P, PO=X.PO, ml=X.ml, W=X.W;
   const card=(t,sub,c,b)=>`<div class="sc-card" style="--c:${c}"><h3><b>${t}</b><span>${sub||''}</span></h3><div class="b">${b}</div></div>`;
   const sw=(k,cur)=> screen? `<span class="ds-sw" data-k="${k}">${[[20,'Top 20'],[50,'Top 50'],[0,'All']].map(([v,l])=>`<button data-v="${v}" class="${v===cur?'on':''}">${l}</button>`).join('')}</span>` : '';
-  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">Season trends · BD sourcing review</div><h2>Season Trends</h2><div>${stChips().map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Dhaka Liaison Office<br>Source: Main DD ${esc(meta.fileName||'')}<br>${ST_C.asOf?'Latest order date in the DD '+stDT(ST_C.asOf)+'<br>':''}Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
+  let h=`<div class="sc-ban"><div style="position:relative;z-index:1"><div class="k">Season trends · BD sourcing review</div><h2>Season Trends</h2><div>${stChips().map(x=>`<span class="sc-chip">${esc(x)}</span>`).join('')}</div></div><div class="m">Demo Sourcing Office<br>Source: Main DD ${esc(meta.fileName||'')}<br>${ST_C.asOf?'Latest order date in the DD '+stDT(ST_C.asOf)+'<br>':''}Report date ${fmtDate(todaySerial(),'dd-mmm-yy')}</div></div>`;
   const ok=pr=> pr && !pr.na && pr.g!=null, os=X.D.filter(o=>o.open && o!==F && o.pr && !o.pr.na && o.pr.g!=null).slice(-1)[0];
   const bUp=X.bm[0], bDn=X.bm[X.bm.length-1];
   const K=stKpiList(X);
@@ -8736,7 +8736,7 @@ function capHTML(P,X,pdf){ const F=X.F, labs= pdf? F.months.map(l=>l.replace(/^(
   if(X.nb.length) h+=card(P==='D'?'Orders but no capacity offered':'Factories with orders but no capacity booked','occupied quantity with no offered capacity in the file',SCP.amb, rpTbl([[P==='D'?'Supplier':'Factory'],[who],['Occupied, all months',1],['Remarks']], X.nb.map(r=>[esc(r.name),esc(r.grp),scQty(r.m.reduce((t,[,c])=>t+(c||0),0)),esc(r.rem)])));
   h+=card(P==='D'?'Suppliers, month by month':'Factories, month by month',`${X.T.n} ${P==='D'?'suppliers':'factories'}${X.rs.length>X.T.n?' ('+X.rs.length+' lines in the file)':''} · utilisation per month, hover a cell for offered, occupied and free`,SCP.sl,
     rpTbl([[P==='D'?'Supplier':'Factory'],[who],['Type'],['Brand'],['Capacity',1],['Lines',1]].concat(mHead), X.rs.slice().sort((a,b)=>(b.cap||0)-(a.cap||0)).map(r=>[esc(r.name),esc(r.grp),esc(r.type),esc(r.brand),r.cap!=null?scQty(r.cap):'',r.lines!=null?r.lines:''].concat(r.m.map(([o,c])=>capCell(o,c))))));
-  h+=`<div class="sc-note">Source: ${esc(F.file)}, sheet ${esc(F.sheet)}. Free space = offered minus occupied (the file often writes "All booked"). Utilisation = occupied / offered. Gauge lines of one supplier (12gg, multi gg) are added together into one supplier. Capacity is the supplier's total monthly capacity, not only for the buyer.</div><div class="sc-foot"><span>${title}</span><span>Dhaka Liaison Office</span></div>`;
+  h+=`<div class="sc-note">Source: ${esc(F.file)}, sheet ${esc(F.sheet)}. Free space = offered minus occupied (the file often writes "All booked"). Utilisation = occupied / offered. Gauge lines of one supplier (12gg, multi gg) are added together into one supplier. Capacity is the supplier's total monthly capacity, not only for the buyer.</div><div class="sc-foot"><span>${title}</span><span>Demo Sourcing Office</span></div>`;
   return h; }
 async function capRender(P){ capBind(P); await capLoad(); const S=CAP[P], id='cap'+P, body=document.getElementById(id+'Body'), F= P==='D'? CAP.dlo : CAP.ag;
   const inf=document.getElementById(id+'Info'), V=capCur(F); if(F){ const wn=(F.warn||[]).length? `<br><b style="color:var(--bad,#b42318)">Check the file: ${esc(F.warn.join('; '))}.</b>` : '', st= V.stale? `<br><b style="color:var(--bad,#b42318)">All months in this file are past. Import the latest capacity file.</b>` : '';
@@ -8834,7 +8834,7 @@ function capSHTML(X, pdf){ const card=(t,sub,c,b)=>`<div class="sc-card" style="
   h+=card('DLO and agents by product type','offered, occupied and free in the window · DLO, agents and total',SCP.ind, rpTbl([['Product type'],['DLO offered',1],['DLO occupied',1],['DLO used',1],['DLO free',1],['Agent offered',1],['Agent occupied',1],['Agent used',1],['Agent free',1],['Total offered',1],['Total used',1]],
     X.groups.map(g=>[esc(g.k),scQty(g.dOff),scQty(g.dOcc),capU(g.dU),scQty(g.dFree),scQty(g.aOff),scQty(g.aOcc),capU(g.aU),scQty(g.aFree),scQty(g.tOff),'<b>'+capU(g.tU)+'</b>']).concat([['<b>Total</b>','<b>'+scQty(X.TD.off)+'</b>','<b>'+scQty(X.TD.occ)+'</b>','<b>'+capU(X.TD.u)+'</b>','<b>'+scQty(X.TD.free)+'</b>','<b>'+scQty(X.TA.off)+'</b>','<b>'+scQty(X.TA.occ)+'</b>','<b>'+capU(X.TA.u)+'</b>','<b>'+scQty(X.TA.free)+'</b>','<b>'+scQty(X.TT.off)+'</b>','<b>'+capU(X.TT.u)+'</b>']])));
   h+=card('Month by month','utilisation per month, DLO and agents',SCP.teal, capSPair(X.months.map(m=>({label:pdf? m.label.replace(/^(\w{3})\w*'/,"$1 '") : m.label, d:m.d.u, a:m.a.u}))));
-  h+=`<div class="sc-note">Source: the DLO capacity file (sheet Capacity) and the agent capacity file (sheet Capacity Booking). Utilisation = occupied / offered for the buyer. Free = offered minus occupied. The agent file covers the agents and factories in its booking list only.</div><div class="sc-foot"><span>Capacity Summary</span><span>Dhaka Liaison Office</span></div>`;
+  h+=`<div class="sc-note">Source: the DLO capacity file (sheet Capacity) and the agent capacity file (sheet Capacity Booking). Utilisation = occupied / offered for the buyer. Free = offered minus occupied. The agent file covers the agents and factories in its booking list only.</div><div class="sc-foot"><span>Capacity Summary</span><span>Demo Sourcing Office</span></div>`;
   return h; }
 let CAPS_BOUND=false;
 async function capRenderS(){ await capLoad(); const S=CAP.S, body=document.getElementById('capSBody');
