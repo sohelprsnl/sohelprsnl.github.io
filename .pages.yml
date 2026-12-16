@@ -263,7 +263,7 @@ content:
         label: When
         type: string
         required: true
-        description: For example, Aug 2026 or 2024–25
+        description: For example, Aug 2026 or 2024-25
       - name: title
         label: Title
         type: string
