@@ -5,28 +5,29 @@
     "accent": "a-ops",
     "cover": "assets/card-tool-sourcing-review.jpg",
     "cover_alt": "BD Sourcing Review demo video thumbnail: One file in. Full review out. Click to watch on YouTube",
-    "title": "BD Sourcing Review: Orders, Seasons and Capacity",
-    "meta": "Nov 2026 · LPP S.A. · Windows desktop app",
-    "intro": "How much BD business does the Dhaka Liaison Office hold, how is it moving season to season, how much is cancelled, and how much capacity is still free? The answers sit in the Main DD, more than 100,000 order lines, and in two capacity files. I built BD Sourcing Review to read them and answer on eleven review pages, ready to share with management.",
+    "title": "BD Sourcing Review",
+    "meta": "Nov 2026, Windows desktop app",
+    "intro": "Management asks how much Bangladesh business the office holds, how it moves by season, how much is cancelled and how much capacity is free. The answers sat in one very large order export and two capacity files.",
     "list_label": "What it does",
     "points": [
-      "Imports the Main DD export (DD_BD) and reads every row in about half a minute. The DD stays saved until a newer one is imported. If an import fails, the page says why.",
+      "Imports the main order export and reads every row in about half a minute. The order export stays saved until a newer one is imported. If an import fails, the page says why.",
       "Season Trends: two groups only, a focus season and the seasons it is compared with. Both sides take more than one season, added together. Measure by quantity, POs, FOB value or average price, always on the full season with no date cut-off. A season still being bought is marked \"so far (still open)\". A lower average price shows green, a higher one red.",
-      "Buyer Season Trends (new): per buyer, a \"DLO only\" view and a \"DLO vs Agent/Direct\" view. Cards, a season comparison chart, departments, subclasses and suppliers side by side, a like for like price, DLO share per buyer, and a push list of departments where DLO is lower than agents but agents got more.",
+      "Buyer Season Trends: per buyer, a \"DLO only\" view and a \"DLO vs Agent/Direct\" view. Cards, a season comparison chart, departments, subclasses and suppliers side by side, a like for like price, DLO share per buyer, and a push list of departments where DLO is lower than agents but agents got more.",
       "DLO vs Agent/Direct: Volume and Price on one page with a switch. POs, quantity, FOB value and median FOB for DLO and agents inside the same brand and subclass, with price bands, an action per group and key findings in plain words.",
       "Supplier Scorecard: filters follow each other, Channel, then Supplier, then Factory, and each takes more than one pick. Picking agents adds an agent view: price against DLO by category, buyers, factories and rank. Supplier Price Benchmark compares one supplier with its closest competitors, whose names can be hidden.",
       "Buyer Scorecard and Cancelled Orders: one buyer's DLO share and suppliers, and cancel % by channel, supplier, agent, buyer, brand, department and season, with whether the order was placed again.",
       "DLO Capacity, Agent Capacity, Capacity Summary and DLO Department Suppliers: offered, booked and free capacity by supplier, product type, brand and month, against a 60-80% target band, and DLO suppliers by product type and gender.",
-      "Every list runs biggest to smallest, and every % list from highest + to lowest -. Present mode for meetings is light and fits each slide to the screen. Every page exports to PDF, PowerPoint and Excel with the same file name. Tabs open about twice as fast on large DD files."
+      "Every list runs biggest to smallest, and every % list from highest + to lowest -. Present mode for meetings is light and fits each slide to the screen. Every page exports to PDF, PowerPoint and Excel with the same file name. Tabs open about twice as fast on large order export files."
     ],
-    "footnote": "Packaged as a Windows installer (v1.1.29, Windows 10 and 11, 64-bit, Electron 45). Runs offline, needs no admin rights and uploads no data. The same page also opens in a browser. The demo uses made-up buyers, suppliers, agents, prices and capacity over about three years of seasons, and plain demo exports.",
+    "footnote": "Windows installer, version 1.1.29. Runs offline and needs no admin rights.",
     "link_label": "Try the demo",
     "link_url": "tools/bd-sourcing-review.html",
     "video_cover": "assets/video-bd-sourcing-review.jpg",
     "video_url": "https://youtu.be/9M60CLbW1ro",
-    "video_label": "Watch the 1:34 demo in 4K on YouTube",
+    "video_label": "Video, 1:34",
     "video2_url": "https://youtube.com/shorts/NGa1UG-oWiE",
-    "video2_label": "Watch the Short (vertical)"
+    "video2_label": "Short version",
+    "result": "Reads the full order export in about half a minute and answers on eleven review pages. Each page exports to PDF, PowerPoint and Excel."
   },
   {
     "section": "tools",
@@ -34,9 +35,9 @@
     "accent": "a-ops",
     "cover": "assets/video-development-sample-follow-up.jpg",
     "cover_alt": "Development Sample Follow-Up demo video thumbnail: Every sample. On time. Click to watch on YouTube",
-    "title": "Development Sample Follow-Up: Supplier Sample Tracking",
-    "meta": "Nov to Dec 2026 · LPP S.A. · Windows desktop app",
-    "intro": "Development samples were followed up in one Excel chart per supplier. Every season the charts were merged by hand to answer simple questions: who sent what, when, and was it on time. I built Development Sample Follow-Up to hold every supplier sample in one place. Import the supplier charts once. The rules, the lead time, the on-time result and the reports update themselves.",
+    "title": "Development Sample Follow-Up",
+    "meta": "Nov to Dec 2026, Windows desktop app",
+    "intro": "Each supplier had its own Excel chart for development samples. Every season we merged the charts by hand to see who sent what, when, and whether it was on time.",
     "list_label": "What it does",
     "points": [
       "Imports supplier charts and shows every new and changed row before it is saved. Matches rows by supplier, season, model and colour.",
@@ -49,14 +50,15 @@
       "Mail to Suppliers prepares one Outlook draft per supplier with its own rows attached. Nothing is sent from the app.",
       "Present mode and one-click PDF, PowerPoint and Excel reports. Auto backup, snapshots and a full change log. Light, navy, green and dark themes."
     ],
-    "footnote": "Packaged as a Windows installer (v1.2.14). Runs offline, needs no admin rights and uploads no data. The demo uses made-up suppliers, brands, buyers, models and dates.",
+    "footnote": "Windows installer, version 1.2.14. Runs offline and needs no admin rights.",
     "link_label": "Try the demo",
     "link_url": "tools/development-follow-up-master.html",
     "video_cover": "assets/video-development-sample-follow-up.jpg",
     "video_url": "https://youtu.be/u3QhnLRbsD0",
-    "video_label": "Watch the 1:59 demo in 4K on YouTube",
+    "video_label": "Video, 1:59",
     "video2_url": "https://youtube.com/shorts/cr6CLLINbk4",
-    "video2_label": "Watch the Short (vertical)"
+    "video2_label": "Short version",
+    "result": "One database for all supplier samples. 19 rules check every import, and lead time and on-time results update by themselves."
   },
   {
     "section": "tools",
@@ -64,9 +66,9 @@
     "accent": "a-ops",
     "cover": "assets/card-tool-follow-up-master.jpg",
     "cover_alt": "Follow-Up Master demo video thumbnail: One import. Chart done. Click to watch on YouTube",
-    "title": "Follow-Up Master: Production Follow-Up for Merchandising",
-    "meta": "Sep to Nov 2026 · LPP S.A. · Windows desktop app",
-    "intro": "Every week the production follow-up chart was rebuilt by hand in Excel from the main order export, and the weekly status emails to each buyer were typed out one by one. I built Follow-Up Master to hold the chart as a live app: the same 42 columns, the same formulas, with the import, the checks and the buyer emails built in.",
+    "title": "Follow-Up Master",
+    "meta": "Sep to Nov 2026, Windows desktop app",
+    "intro": "Every week the production follow-up chart was rebuilt by hand from the main order export. The status email to each buyer was typed one by one.",
     "list_label": "What it does",
     "points": [
       "Keeps Running Orders and Shipped Orders in an Excel-style grid: 42 columns A to AP, live formulas with row-relative references, filters with counts, a subtotal row that follows every filter, frozen panes, copy and paste over blocks, undo and redo, and a Done mark per row that clears itself when the order changes.",
@@ -74,20 +76,21 @@
       "TNA & Critical Path: 15 checks across both sheets, such as sewing started before PP approval, fabric inhouse less than 3 days before sewing, shipment sample not sent with the ETD close, and duplicate PO numbers. Each check lists its rows and opens them in the sheet.",
       "Auto Production Reports: pick an ETD cut-off (ETD weeks run Monday to Monday) and a shipped period, tick the buyers, and download one Outlook draft per buyer with To, CC, subject and the order table filled in. Columns, headers and a note below the table are configurable. Nothing is sent from the app.",
       "Weekly DLO Shipment Status: POs shipped and not shipped by ETD week (Tuesday to Monday), month, quarter, half-year, year or season, by supplier and brand/department, with charts, a PO drill-down and an Excel export in the management format.",
-      "Buyer handovers: when a buyer moves to the inactive list, the open orders still under that name count under the buyer who covers the same brand and department. A hand-typed Shipped Quantity column, and the DD ETD kept exactly as the DD shows it.",
+      "Buyer handovers: when a buyer moves to the inactive list, the open orders still under that name count under the buyer who covers the same brand and department. A hand-typed Shipped Quantity column, and the order export ETD kept exactly as the order export shows it.",
       "My Buyers List: buyer contacts with brand, department and subclass filled from the orders, an inactive list built from buyers who have orders but no contact, checks for missing or duplicate emails, and a styled two-sheet Excel export.",
       "Dashboard with live figures from the same formulas: order status, ETD due in 7 and 30 days, overdue milestones in red and amber, orders by buyer and supplier.",
       "DLO vs Agent pages that compare the liaison office's own orders with agent orders from the same export, by buyer, brand and season, and by price band when the export carries prices.",
-      "KPI Pulse loads beside the chart and is fed both sheets, so the ten KPI sheets rebuild from the live data. Exports the chart to Excel with colours, formats and formulas kept. Backs everything up to one file, with an automatic backup to a folder on the computer. The demo includes a made-up weekly DD export, so the import and the DLO vs Agent pages can be tried too."
+      "KPI Pulse loads beside the chart and is fed both sheets, so the ten KPI sheets rebuild from the live data. Exports the chart to Excel with colours, formats and formulas kept. Backs everything up to one file, with an automatic backup to a folder on the computer. The demo includes a made-up weekly order export, so the import and the DLO vs Agent pages can be tried too."
     ],
-    "footnote": "Packaged as a Windows installer (v1.2.36). Runs offline, needs no admin rights and uploads no data. In daily use on a real order book. Every change is tested in the browser with the real data before it is built into the installer. The LPP BD review pages now live in their own app, BD Sourcing Review.",
+    "footnote": "Windows installer, version 1.2.36. Runs offline and needs no admin rights. In daily use.",
     "link_label": "Try the demo",
     "link_url": "tools/production-follow-up-master.html",
     "video_cover": "assets/video-follow-up-master.jpg",
     "video_url": "https://youtu.be/QdkpHVHvikk",
-    "video_label": "Watch the 1:30 demo in 4K on YouTube",
+    "video_label": "Video, 1:30",
     "video2_url": "https://youtube.com/shorts/cd_gQkdFVuk",
-    "video2_label": "Watch the Short (vertical)"
+    "video2_label": "Short version",
+    "result": "The same 42-column chart, now with a checked import, 15 critical path checks and one draft email per buyer. I use it every day."
   },
   {
     "section": "tools",
@@ -96,8 +99,8 @@
     "cover": "assets/card-tool-contact-mailing.jpg",
     "cover_alt": "Cover card for Contact & Mailing Manager: address checks, company confirmations, Outlook drafts",
     "title": "Contact & Mailing Manager",
-    "meta": "Sep 2026 · LPP S.A. · Windows desktop app",
-    "intro": "Supplier mailing lists held wrong and outdated addresses. Mails bounced and suppliers missed updates. I built Contact & Mailing Manager to clean the supplier contact master and keep it confirmed with each company.",
+    "meta": "Sep 2026, Windows desktop app",
+    "intro": "Supplier mailing lists held wrong and old addresses. Mails bounced and suppliers missed updates.",
     "list_label": "What it does",
     "points": [
       "Checks every email address and mobile number, flags likely typos, disposable and role addresses, and shows the reason under each health label.",
@@ -109,9 +112,10 @@
       "Builds a clean “Ready to Mail” list for Outlook, with saved lists, batches and copy by company.",
       "Keeps a change history for every contact, dated versions, duplicate merging and a restore bin, and backs up everything to one file with an optional password."
     ],
-    "footnote": "Packaged as a Windows installer (v1.0.3). Runs offline, needs no admin rights and uploads no data. Checked end to end: 32 desktop tests, and the same page running in the browser in six colour themes and at phone width.",
+    "footnote": "Windows installer, version 1.0.3. Runs offline and needs no admin rights. The only thing it sends out is the company domain name, for the mail server check, and only after the user agrees.",
     "link_label": "Try the demo",
-    "link_url": "tools/contact-mailing-manager.html"
+    "link_url": "tools/contact-mailing-manager.html",
+    "result": "Checks every address, gets each company to confirm its own contacts, and keeps bounced addresses out of every new list."
   },
   {
     "section": "tools",
@@ -119,23 +123,24 @@
     "accent": "a-ops",
     "cover": "assets/card-tool-swot-charts.jpg",
     "cover_alt": "Cover card for SWOT Studio: supplier SWOT decks, factory library, DD review, 4K decks",
-    "title": "SWOT Studio: Supplier SWOT Deck Builder",
-    "meta": "Sep 2026 · LPP S.A. · Windows desktop app",
-    "intro": "Supplier review decks needed the same eight pages for every factory and every season. Building them by hand was slow, and the numbers were easy to get wrong. I built a studio that keeps one factory library and the order data, then builds the full SWOT deck for any factory or category.",
+    "title": "SWOT Studio",
+    "meta": "Sep 2026, Windows desktop app",
+    "intro": "Supplier reviews needed the same eight pages for every factory and every season. Building them by hand was slow, and the numbers were easy to get wrong.",
     "list_label": "What it does",
     "points": [
       "Keeps one factory library: basic information, the four SWOT boxes, up to 3 photos, SC and QA audit reports and contacts, with two lock levels.",
       "Reads and writes every Excel format, including a one-factory form the supplier fills and sends back.",
-      "Holds order, shipped and late quantities per season and factory, shows each factory’s SWOT status and flags shipped above order.",
-      "Rechecks the order data against the weekly DD order export and changes only what the user approves.",
+      "Holds order, shipped and late quantities per season and factory, shows each factory’s SWOT status, and flags shipped above order.",
+      "Rechecks the order data against the weekly order export and changes only what the user approves.",
       "Builds the 8-page deck for one factory, a category or all factories: cover, factory information, SWOT, order comparison, punctuality, audit reports and contacts.",
       "Exports PowerPoint, PDF and JPEG in 4K, single charts for mails, and the order summary to Excel.",
       "Includes a guidebook with a picture of every screen, saved as an A4 PDF.",
       "Backs up all data to one file, to keep it safe or move it to a new computer."
     ],
-    "footnote": "Packaged as a Windows installer (v1.0.6). Runs offline, needs no admin rights and uploads no data. Checked end to end on a library of 151 factories and a DD export of 118,474 order lines.",
+    "footnote": "Windows installer, version 1.0.6. Runs offline and needs no admin rights.",
     "link_label": "Try the demo",
-    "link_url": "tools/swot-chart-builder.html"
+    "link_url": "tools/swot-chart-builder.html",
+    "result": "One factory library builds the eight-page deck for one factory, a category or all factories."
   },
   {
     "section": "tools",
@@ -143,9 +148,9 @@
     "accent": "a-ops",
     "cover": "assets/card-tool-kpi-dashboard.jpg",
     "cover_alt": "Cover card for KPI Pulse: 10 KPI sheets, 14 filters, live Excel export",
-    "title": "KPI Pulse for Merchandising Management",
-    "meta": "Aug to Sep 2026 · LPP S.A. · Windows desktop app",
-    "intro": "Management needed a clear view of order status and team performance. The data sat in running and shipped order sheets that took hours to summarise. I built KPI Pulse: drop the orders workbook, and the KPI sheets build themselves.",
+    "title": "KPI Pulse",
+    "meta": "Aug to Sep 2026, Windows desktop app",
+    "intro": "Management needed order status and team performance. The data sat in running and shipped order sheets that took hours to summarise.",
     "list_label": "What it does",
     "points": [
       "Builds 10 KPI sheets: executive dashboard, supplier vs brand, supplier performance, buyer dashboard, PO KPIs by season, buyer, workload and split, a SWOT prep sheet by season, merchandiser and supplier, and a data quality check.",
@@ -157,9 +162,10 @@
       "Prints any sheet on A4 landscape, saves it as PDF, or exports it as CSV.",
       "Ships a blank input template with the 42 column headers, formats, dropdowns and one worked order per sheet."
     ],
-    "footnote": "Packaged as a Windows installer (v1.1.0). Runs offline, needs no admin rights and uploads no data. Checked end to end on a real order book of 3,362 rows: 14 desktop tests, the LibreOffice recalculation of every live cell, and the same page running in the browser.",
+    "footnote": "Windows installer, version 1.1.0. Runs offline and needs no admin rights.",
     "link_label": "Try the demo",
-    "link_url": "tools/kpi-dashboard.html"
+    "link_url": "tools/kpi-dashboard.html",
+    "result": "Drop in the order workbook and 10 KPI sheets build themselves, with 14 filters that also work in the Excel export."
   },
   {
     "section": "tools",
@@ -168,8 +174,8 @@
     "cover": "assets/card-tool-visit-planner.jpg",
     "cover_alt": "Cover card for the Production Merchandiser Visit Planner: 4-week ETD, calendar, Outlook drafts",
     "title": "Production Merchandiser Visit Planner",
-    "meta": "Aug to Sep 2026 · LPP S.A. · Windows desktop app",
-    "intro": "Production merchandisers planned weekly factory visits by hand from the order export. It took time, and inspection windows were easy to miss. I built a planner that reads the PM allocation and the weekly master order export, then builds the visit plan for the week.",
+    "meta": "Aug to Sep 2026, Windows desktop app",
+    "intro": "Production merchandisers planned factory visits by hand from the order export. Inspection windows were easy to miss.",
     "list_label": "What it does",
     "points": [
       "Plans backwards from the ex-factory date, derived from the vendor pickup date.",
@@ -181,24 +187,25 @@
       "Adds visits to the Office 365 calendar and creates Outlook drafts.",
       "Backs up all planner data to one file, to keep it safe or move it to a new computer."
     ],
-    "footnote": "Packaged as a Windows installer (v1.0.6). Runs offline, needs no admin rights and uploads no data. A 94-test regression suite gives identical results in the browser and the desktop app, and a real 112,933-row order export plans exactly as it did in the first certified version.",
+    "footnote": "Windows installer, version 1.0.6. Runs offline and needs no admin rights. A set of 94 tests gives the same plan in the browser and in the desktop app.",
     "link_label": "Try the demo",
-    "link_url": "tools/pm-visit-planner.html"
+    "link_url": "tools/pm-visit-planner.html",
+    "result": "Works back from the ex-factory date and builds the weekly visit plan, ready to edit and add to the calendar."
   },
   {
     "section": "web",
     "id": "pgd-gb-attachment",
     "accent": "a-build",
     "cover": "assets/card-pgd-attachment.jpg",
-    "cover_alt": "Cover card for the PGD-GB Batch 11 Industry Attachment and Final Defense",
-    "title": "PGD-GB Industry Attachment Report & Final Defense",
-    "meta": "Defended Aug 2026 · IBA, University of Dhaka",
-    "intro": "My Module 3 internship study: sustainable and ethical sourcing practices and their challenges in the Bangladeshi RMG industry, seen from a buying and liaison office. I published the full report and the defense deck as one site.",
+    "cover_alt": "Cover card for the PGD-GB Batch 11 Industry Attachment and Final Defence",
+    "title": "PGD-GB Industry Attachment Report and Final Defence",
+    "meta": "Defended 19 August 2026, IBA, University of Dhaka",
+    "intro": "My internship study on sustainable and ethical sourcing in Bangladesh RMG, seen from a buying and liaison office. The full report and the defence slides are on one site.",
     "list_label": "What it holds",
     "points": [
       "The full report: eight sections, five tables, six figures, references and appendices.",
-      "The 12-slide defense deck in HD, with PPTX and PDF downloads.",
-      "Defense schedule: Board 05, Slot 1, Wednesday 19 August 2026, online.",
+      "The 12-slide defence deck in HD, with PPTX and PDF downloads.",
+      "Defence schedule: Board 05, Slot 1, Wednesday 19 August 2026, online.",
       "Evidence from woven-bottoms sourcing at the LPP S.A. Bangladesh Liaison Office."
     ],
     "footnote": "Supervisor: Mohammad Saif Noman Khan, Associate Professor, IBA.",
@@ -212,8 +219,8 @@
     "cover": "assets/card-pgd-archive.jpg",
     "cover_alt": "Cover card for the PGD-GB Programme Archive: 46 lecturers, 108 classes, 3 modules, 30 credits",
     "title": "PGD-GB Batch 11 Programme Archive",
-    "meta": "Jun 2026 · IBA, University of Dhaka",
-    "intro": "Course details for the IBA-SICIP Post Graduate Diploma in Garment Business were spread across notices, groups and files. Classmates had no single place to find them. I built an independent archive of the programme for Batch 11.",
+    "meta": "July 2026, IBA, University of Dhaka",
+    "intro": "Course details were spread across notices, groups and files. I put the full record of Batch 11 in one searchable place.",
     "list_label": "What it holds",
     "points": [
       "Searchable profiles of 46 faculty and industry lecturers.",
@@ -232,8 +239,8 @@
     "cover": "assets/card-pgd-results.jpg",
     "cover_alt": "Cover card for the PGD-GB Batch 11 Result Checker: roll and name lookup, transcript, CGPA",
     "title": "PGD-GB Batch 11 Result Checker",
-    "meta": "Jun 2026 · IBA, University of Dhaka",
-    "intro": "Classmates had no simple way to view their own marks and transcript. I extracted marks from scanned PDF result sheets, checked the grade and GPA logic in Excel, and built the page on GitHub Pages.",
+    "meta": "June 2026, IBA, University of Dhaka",
+    "intro": "Classmates had no simple way to see their own marks and transcript. Each student opens the result with a roll number and name.",
     "list_label": "What it does",
     "points": [
       "Each student looks up their own result with roll number and name.",
@@ -251,19 +258,13 @@
     "accent": "a-build",
     "cover": "assets/card-sohelprsnl-2026.jpg",
     "cover_alt": "Cover card for sohelprsnl.com: Md. Sohel Rana, Merchandising Team Leader, Dhaka.",
-    "title": "Personal Portfolio Website, sohelprsnl.com",
-    "meta": "Jun 2026 · Personal",
-    "intro": "A CV and a LinkedIn profile could not show my full work in one place. I designed and built this site without a developer, using AI tools.",
+    "title": "This website, sohelprsnl.com",
+    "meta": "June 2026",
+    "intro": "My career record, newsletter, publications and projects in one place. Designed and written by me.",
     "list_label": "What it covers",
-    "points": [
-      "Career history, achievements and core skills in merchandising, sourcing and supplier management.",
-      "My weekly newsletter, RMG Xpress Insights by Sohel, with 36 issues.",
-      "Published articles and industry writing.",
-      "Education, certifications and contact details.",
-      "Links to my independent web projects."
-    ],
+    "points": [],
     "footnote": "",
-    "link_label": "See the code on GitHub",
+    "link_label": "See the source on GitHub",
     "link_url": "https://github.com/sohelprsnl/sohelprsnl.github.io"
   },
   {
@@ -273,8 +274,8 @@
     "cover": "assets/card-denim-washing.jpg",
     "cover_alt": "Cover card for Denim Washing: A Buyer's Introduction, an 86-slide open training deck",
     "title": "Denim Washing: A Buyer’s Introduction",
-    "meta": "Sep 2026 · RMG Xpress Insights by Sohel",
-    "intro": "Buyers and young merchandisers approve washes they cannot yet read. I wrote an 86-slide deck that explains what each wash is, what it does to the garment, what it costs and where it goes wrong. This is the open edition, with no company data in it.",
+    "meta": "September 2026, RMG Xpress Insights by Sohel",
+    "intro": "Buyers and young merchandisers approve washes they cannot yet read. This 86-slide deck explains what each wash is, what it does to the garment, what it costs and where it goes wrong.",
     "list_label": "What it covers",
     "points": [
       "Denim basics: indigo, ring dyeing, weight, stretch and why the same wash looks different on different fabrics.",

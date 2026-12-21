@@ -2,26 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<script>
-/* Theme boot. Inline and synchronous on purpose: it must set the attribute
-   before first paint, otherwise a dark-mode visitor sees a white flash. */
-(function(){try{
-  var s=localStorage.getItem("theme");
-  var d=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;
-  document.documentElement.setAttribute("data-theme", s || (d?"dark":"light"));
-}catch(e){}})();
-</script>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; frame-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://myaiintl.com https://msr.goatcounter.com; connect-src 'self' https://msr.goatcounter.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; frame-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://msr.goatcounter.com; connect-src 'self' https://msr.goatcounter.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Publications, Md. Sohel Rana</title>
-<meta name="description" content="Published papers and preprints by Md. Sohel Rana: apparel sourcing, trade policy, EUDR, and compliance perspectives from Bangladesh RMG, with DOIs on Zenodo.">
+<title>Publications | Md. Sohel Rana</title>
+<meta name="description" content="Papers and preprints by Md. Sohel Rana on apparel sourcing, trade policy, EUDR and compliance in Bangladesh RMG, with DOIs on Zenodo.">
 <meta name="author" content="Md. Sohel Rana">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d141f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12151a" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://sohelprsnl.com/publications.html">
-<link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="apple-mobile-web-app-title" content="Sohel Rana">
@@ -33,22 +24,20 @@
 <meta property="og:site_name" content="Md. Sohel Rana">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://sohelprsnl.com/publications.html">
-<meta property="og:title" content="Research and Publications | Md. Sohel Rana">
-<meta property="og:description" content="A magazine article in At Right Angles, five preprints and an open denim washing training deck with DOIs on Zenodo: man-made fibre transition, EUDR bill of materials risk, sludge governance, and cotton-origin tariff policy.">
+<meta property="og:title" content="Publications | Md. Sohel Rana">
+<meta property="og:description" content="Papers and preprints by Md. Sohel Rana on apparel sourcing, trade policy, EUDR and compliance in Bangladesh RMG, with DOIs on Zenodo.">
 <meta property="og:image" content="https://sohelprsnl.com/assets/og-card-sohel-2026.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:alt" content="Md. Sohel Rana, Merchandising Team Leader, Dhaka. 15+ years in Bangladesh RMG, 3 million pieces a year, 97% on-time delivery.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Research and Publications | Md. Sohel Rana">
-<meta name="twitter:description" content="An At Right Angles magazine article, five preprints and a denim washing training deck with DOIs on Zenodo: MMF transition, EUDR, sludge governance, and cotton-origin tariff policy.">
+<meta name="twitter:title" content="Publications | Md. Sohel Rana">
+<meta name="twitter:description" content="Papers and preprints by Md. Sohel Rana on apparel sourcing, trade policy, EUDR and compliance in Bangladesh RMG, with DOIs on Zenodo.">
 <meta name="twitter:image" content="https://sohelprsnl.com/assets/og-card-sohel-2026.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<noscript><style>.reveal,.stagger>*{opacity:1!important;transform:none!important}.scroll-progress{display:none}</style></noscript>
+<link rel="preload" href="/assets/fonts/libre-franklin-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script src="/assets/theme.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -129,180 +118,112 @@
 </script>
 </head>
 <body>
-
 <a class="skip-link" href="#main">Skip to content</a>
-<div class="scroll-progress" aria-hidden="true"></div>
-
-<div class="topbar">
+<!-- MENU:START (same on every page, edit scripts/menu.html) -->
+<div class="site-head">
   <div class="container">
-    <div>Apparel Merchandising &amp; Sourcing &middot; Bangladesh RMG &middot; 15+ years</div>
-    <div style="display: flex; align-items: center; gap: 8px;"><img src="assets/newsletter-logo.png" alt="RMG Xpress Logo" style="height: 24px; width: auto;"><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7404103356878589952" target="_blank" rel="noopener">RMG Xpress Insights by Sohel &middot; new issue every week &rarr;</a></div>
-  </div>
-</div>
-
-<nav class="main">
-  <div class="container">
-    <a class="brand" href="index.html">Md. Sohel Rana <span class="brand-mark">(MSR)</span></a>
-    <button class="menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" onclick="var l=document.querySelector('nav .links');l.classList.toggle('open');this.setAttribute('aria-expanded', l.classList.contains('open'));">&#9776;</button>
-    <div class="links">
-      <a href="about.html">About</a>
-      <a href="journey.html">Career Journey</a>
-      <a href="articles.html" class="active">Writing</a>
-      <a href="projects.html">Projects</a>
-      <a href="ai-learning.html">AI Learning</a>
-      <a href="resources.html">Resources</a>
-      <a href="contact.html">Contact</a>
-    </div>
+    <a class="brand" href="/">Md. Sohel Rana</a>
+    <nav class="links" id="menu" aria-label="Main">
+      <a href="/about.html">About</a>
+      <a href="/journey.html">Career</a>
+      <a href="/articles.html" aria-current="page">Writing</a>
+      <a href="/projects.html">Projects</a>
+      <a href="/ai-automation.html">Automation</a>
+      <a href="/ai-learning.html">AI Learning</a>
+      <a href="/resources.html">Resources</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
     <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch between light and dark theme">
-      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
     </button>
+    <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false">Menu</button>
   </div>
-</nav>
-
-<header class="hero" id="main">
-  <div class="container" style="padding-top:28px;padding-bottom:32px">
-    <div class="writing-tabs-wrap"><nav class="writing-tabs" aria-label="Writing"><a href="articles.html">Newsletter</a><a href="publications.html" aria-current="page">Publications</a></nav></div>
-    <div class="hero-text">
-      <p class="kicker">Publications</p>
-      <h1>Research and policy writing, with a DOI.</h1>
-      <p class="mission">Preprints and policy commentary on apparel sourcing, trade, and compliance, written from inside Bangladesh RMG and published on Zenodo, plus a mathematics article in At Right Angles and an open denim washing training deck. Each entry links to the full work.</p>
-      <a class="orcid-badge" href="https://orcid.org/0009-0008-7153-4479" target="_blank" rel="noopener me">
-        <svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-          <path fill="#A6CE39" d="M256 128c0 70.7-57.3 128-128 128S0 198.7 0 128 57.3 0 128 0s128 57.3 128 128z"/>
-          <path fill="#FFF" d="M86.3 186.2H70.9V79.1h15.4v107.1zM78.6 66.9c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4z"/>
-        </svg>
-        <span class="orcid-text">
-          <span class="orcid-label">ORCID iD</span>
-          <span class="orcid-id">0009-0008-7153-4479</span>
-        </span>
-        <span class="orcid-go">View record &#8599;</span>
-      </a>
-      <a class="orcid-badge scholar-badge" href="https://scholar.google.com/citations?user=A47hFW8AAAAJ&amp;hl=en" target="_blank" rel="noopener me">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#4285F4" d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
-        <span class="orcid-text">
-          <span class="orcid-label">Google Scholar</span>
-          <span class="orcid-id">Md Sohel Rana</span>
-        </span>
-        <span class="orcid-go">View profile &#8599;</span>
-      </a>
-    </div>
+  <div class="selvedge" aria-hidden="true"></div>
+</div>
+<!-- MENU:END -->
+<main id="main">
+<header class="page-top">
+  <div class="container">
+    <nav class="subnav" aria-label="Writing"><a href="articles.html">Newsletter</a><a href="publications.html" aria-current="page">Publications</a></nav>
+    <h1>Publications</h1>
+    <p>Preprints and policy commentary on sourcing, trade and compliance, a mathematics article in At Right Angles, and an open training deck on denim washing.</p>
+    <div class="actions"><a href="https://orcid.org/0009-0008-7153-4479" target="_blank" rel="noopener me">ORCID 0009-0008-7153-4479</a><a href="https://scholar.google.com/citations?user=A47hFW8AAAAJ&amp;hl=en" target="_blank" rel="noopener me">Google Scholar profile</a></div>
   </div>
 </header>
-
-<section>
+<section class="sec">
   <div class="container">
-    <p class="eyebrow reveal">All 7 publications</p>
-    <h2 class="title reveal">Published work</h2>
-    <p class="lede reveal">Click any title to open the full work.</p>
-
-    <div class="grid cols-2 archive-grid">
-    <!-- PUBLICATIONS:START (generated from data, edit in Pages CMS, not here) -->
-    <!-- PUBLICATION 6 -->
-    <div class="article-card reveal">
-      <span class="tag">Article · At Right Angles · Published (digital and print)</span>
-      <h3><a href="https://atrightangles.azimpremjiuniversity.edu.in/seeds-at-the-magic-pond/" target="_blank" rel="noopener">Seeds at the Magic Pond: A Puzzle That Opens Up When You Walk It Backwards</a></h3>
-      <p>A classroom redesign of the magic pond puzzle for Classes 4 to 8, in two levels: doubling ponds worked backwards, then ponds that multiply by 10 and by 7, where some patterns hold and one breaks. Level 1, for Classes 4 and 5, is in the print edition on pages 32 to 39. Level 2, for Classes 6 to 8, is in the digital edition. Developed from my Zenodo preprint, Flowers at the Magic Pond.</p>
-      <div class="meta">November 2026 &middot; At Right Angles, Issue 26 · pp. 32-39 (print) · Azim Premji University · ISSN 2582-1873</div>
-    </div>
-
-    <!-- PUBLICATION 7 -->
-    <div class="article-card reveal">
-      <span class="tag">Training deck · Zenodo</span>
-      <h3><a href="https://doi.org/10.5281/zenodo.22930682" target="_blank" rel="noopener">Denim Washing: A Buyer's Introduction</a></h3>
-      <p>An 86-slide open training deck for buyers, merchandisers and product developers: denim basics, wet and dry processes, laser and ozone, building and approving a wash, quality risk, cost, lead time and compliance.</p>
-      <div class="meta">September 2026 &middot; Zenodo · DOI: 10.5281/zenodo.22930682 · CC BY-NC 4.0</div>
-    </div>
-
-    <!-- PUBLICATION 5 -->
-    <div class="article-card reveal">
-      <span class="tag">Preprint · Zenodo</span>
-      <h3><a href="https://doi.org/10.5281/zenodo.21400562" target="_blank" rel="noopener">Why Bangladesh's Costing Sheets Still Begin With Cotton: Fiscal Signals, the Man-Made Fibre Transition, and the Coordination Problem in Apparel Sourcing</a></h3>
-      <p>Why Bangladesh's shift to man-made fibres is stuck on a coordination problem, read through the FY2026-27 budget signals on MMF yarn VAT and polyester raw material duties.</p>
-      <div class="meta">July 2026 &middot; Zenodo · DOI: 10.5281/zenodo.21400562</div>
-    </div>
-
-    <!-- PUBLICATION 4 -->
-    <div class="article-card reveal">
-      <span class="tag">Preprint · Zenodo</span>
-      <h3><a href="https://doi.org/10.5281/zenodo.21269861" target="_blank" rel="noopener">From the Discharge Pipe to the Sludge Cake: A Sourcing and Policy Perspective on the Shift from Wastewater to Sludge Governance in Bangladesh's Apparel Industry</a></h3>
-      <p>Why apparel compliance is moving from treated wastewater to the sludge it leaves behind, and what ZDHC's shift means for Bangladesh's hazardous-waste infrastructure and sourcing risk.</p>
-      <div class="meta">July 2026 &middot; Zenodo · DOI: 10.5281/zenodo.21269861</div>
-    </div>
-
-    <!-- PUBLICATION 3 -->
-    <div class="article-card reveal">
-      <span class="tag">Preprint · Zenodo</span>
-      <h3><a href="https://doi.org/10.5281/zenodo.21197551" target="_blank" rel="noopener">Your Cotton May Be Safe Under EUDR. Your Entire Bill of Materials May Not Be: A Component-Level Perspective for Apparel Supply Chains</a></h3>
-      <p>Why a cotton garment can still fall under EUDR through its trims, rubber, wood, and packaging, and how a component-level BOM review helps sourcing teams screen risk before the 2026-27 deadlines.</p>
-      <div class="meta">July 2026 &middot; Zenodo · DOI: 10.5281/zenodo.21197551</div>
-    </div>
-
-    <!-- PUBLICATION 2 -->
-    <div class="article-card reveal">
-      <span class="tag">Preprint · Zenodo</span>
-      <h3><a href="https://doi.org/10.5281/zenodo.21041662" target="_blank" rel="noopener">Cotton-Origin-Linked Tariff Preferences and Bangladesh's Apparel Export Diversification to Brazil: A Policy Commentary</a></h3>
-      <p>A policy commentary on the BGMEA proposal to link verified Brazilian cotton to preferential tariff access for Bangladeshi garments in Brazil, and the traceability, pricing, and negotiation conditions it would need to work.</p>
-      <div class="meta">June 2026 &middot; Zenodo · DOI: 10.5281/zenodo.21041662</div>
-    </div>
-
-    <!-- PUBLICATION 1 -->
-    <div class="article-card reveal">
-      <span class="tag">Preprint · Zenodo</span>
-      <h3><a href="https://doi.org/10.5281/zenodo.20787124" target="_blank" rel="noopener">Flowers at the Magic Pond: A Puzzle and the Pattern Hiding Inside It</a></h3>
-      <p>A recreational mathematics article for school students and teachers: a flower puzzle at a magic pond, worked backwards into a general rule built on geometric series.</p>
-      <div class="meta">June 2026 &middot; Zenodo · DOI: 10.5281/zenodo.20787124</div>
-    </div>
-    <!-- PUBLICATIONS:END -->
+    <div class="wide-head"><h2>All 7 publications</h2><p>Each title opens the full work.</p></div>
+    <div class="rows">
+<!-- PUBLICATIONS:START (generated from data, edit in Pages CMS, not here) -->
+      <article>
+        <p class="when">November 2026<br>Article · At Right Angles · Published (digital and print)</p>
+        <div><h3><a href="https://atrightangles.azimpremjiuniversity.edu.in/seeds-at-the-magic-pond/" target="_blank" rel="noopener">Seeds at the Magic Pond: A Puzzle That Opens Up When You Walk It Backwards</a></h3>
+        <p>A classroom redesign of the magic pond puzzle for Classes 4 to 8, in two levels: doubling ponds worked backwards, then ponds that multiply by 10 and by 7, where some patterns hold and one breaks. Level 1, for Classes 4 and 5, is in the print edition on pages 32 to 39. Level 2, for Classes 6 to 8, is in the digital edition. Developed from my Zenodo preprint, Flowers at the Magic Pond.</p><p class="small">At Right Angles, Issue 26 · pp. 32-39 (print) · Azim Premji University · ISSN 2582-1873</p></div>
+      </article>
+      <article>
+        <p class="when">September 2026<br>Training deck · Zenodo</p>
+        <div><h3><a href="https://doi.org/10.5281/zenodo.22930682" target="_blank" rel="noopener">Denim Washing: A Buyer's Introduction</a></h3>
+        <p>An 86-slide open training deck for buyers, merchandisers and product developers: denim basics, wet and dry processes, laser and ozone, building and approving a wash, quality risk, cost, lead time and compliance.</p><p class="small">Zenodo · DOI: 10.5281/zenodo.22930682 · CC BY-NC 4.0</p></div>
+      </article>
+      <article>
+        <p class="when">July 2026<br>Preprint · Zenodo</p>
+        <div><h3><a href="https://doi.org/10.5281/zenodo.21400562" target="_blank" rel="noopener">Why Bangladesh's Costing Sheets Still Begin With Cotton: Fiscal Signals, the Man-Made Fibre Transition, and the Coordination Problem in Apparel Sourcing</a></h3>
+        <p>Why Bangladesh's shift to man-made fibres is stuck on a coordination problem, read through the FY2026–27 budget signals on MMF yarn VAT and polyester raw material duties.</p><p class="small">Zenodo · DOI: 10.5281/zenodo.21400562</p></div>
+      </article>
+      <article>
+        <p class="when">July 2026<br>Preprint · Zenodo</p>
+        <div><h3><a href="https://doi.org/10.5281/zenodo.21269861" target="_blank" rel="noopener">From the Discharge Pipe to the Sludge Cake: A Sourcing and Policy Perspective on the Shift from Wastewater to Sludge Governance in Bangladesh's Apparel Industry</a></h3>
+        <p>Why apparel compliance is moving from treated wastewater to the sludge it leaves behind, and what ZDHC's shift means for Bangladesh's hazardous-waste infrastructure and sourcing risk.</p><p class="small">Zenodo · DOI: 10.5281/zenodo.21269861</p></div>
+      </article>
+      <article>
+        <p class="when">July 2026<br>Preprint · Zenodo</p>
+        <div><h3><a href="https://doi.org/10.5281/zenodo.21197551" target="_blank" rel="noopener">Your Cotton May Be Safe Under EUDR. Your Entire Bill of Materials May Not Be: A Component-Level Perspective for Apparel Supply Chains</a></h3>
+        <p>Why a cotton garment can still fall under EUDR through its trims, rubber, wood, and packaging, and how a component-level BOM review helps sourcing teams screen risk before the 2026–27 deadlines.</p><p class="small">Zenodo · DOI: 10.5281/zenodo.21197551</p></div>
+      </article>
+      <article>
+        <p class="when">June 2026<br>Preprint · Zenodo</p>
+        <div><h3><a href="https://doi.org/10.5281/zenodo.21041662" target="_blank" rel="noopener">Cotton-Origin-Linked Tariff Preferences and Bangladesh's Apparel Export Diversification to Brazil: A Policy Commentary</a></h3>
+        <p>A policy commentary on the BGMEA proposal to link verified Brazilian cotton to preferential tariff access for Bangladeshi garments in Brazil, and the traceability, pricing, and negotiation conditions it would need to work.</p><p class="small">Zenodo · DOI: 10.5281/zenodo.21041662</p></div>
+      </article>
+      <article>
+        <p class="when">June 2026<br>Preprint · Zenodo</p>
+        <div><h3><a href="https://doi.org/10.5281/zenodo.20787124" target="_blank" rel="noopener">Flowers at the Magic Pond: A Puzzle and the Pattern Hiding Inside It</a></h3>
+        <p>A recreational mathematics article for school students and teachers: a flower puzzle at a magic pond, worked backwards into a general rule built on geometric series.</p><p class="small">Zenodo · DOI: 10.5281/zenodo.20787124</p></div>
+      </article>
+      <!-- PUBLICATIONS:END -->
     </div>
   </div>
 </section>
-
-<section class="cta-band">
-  <div class="container">
-    <h2 class="reveal">Prefer the weekly version?</h2>
-    <p class="reveal"><img src="assets/newsletter-logo.png" alt="RMG Xpress Logo" style="height: 32px; width: auto; vertical-align: middle; margin-right: 8px;" loading="lazy" decoding="async">The same thinking, in a short weekly newsletter.</p>
-    <div class="reveal"><a class="btn btn-gold" href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7404103356878589952" target="_blank" rel="noopener">Subscribe on LinkedIn</a></div>
-  </div>
-</section>
-
+</main>
+<!-- FOOTER:START (same on every page, edit scripts/footer.html) -->
 <footer>
   <div class="container">
-    <div style="text-align: center; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid rgba(0,0,0,0.1);"><img src="assets/newsletter-logo.png" alt="RMG Xpress Insights Logo" style="height: 50px; width: auto;" loading="lazy" decoding="async"></div>
     <div class="cols">
-      <div>
-        <div class="brandline">Md. Sohel Rana</div>
-        <p>Merchandising Team Leader at LPP S.A. Bangladesh. Writing weekly on RMG, sourcing, compliance, and AI. Dhaka, Bangladesh.</p>
-      </div>
-      <div>
-        <h3>Explore</h3>
-        <a href="about.html">About</a>
-        <a href="journey.html">Career Journey</a>
-        <a href="articles.html">Newsletter</a>
-        <a href="publications.html">Publications</a>
-        <a href="projects.html">Projects</a>
-        <a href="ai-learning.html">AI Learning</a>
-        <a href="resources.html">Resources</a>
-      </div>
-      <div>
-        <h3>Connect</h3>
-        <a href="mailto:sohel.prsnl@gmail.com">sohel.prsnl@gmail.com</a>
-        <a href="https://www.linkedin.com/in/sohelprsnl/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7404103356878589952" target="_blank" rel="noopener">Newsletter on LinkedIn</a>
+      <p><strong>Md. Sohel Rana</strong><br>Merchandising Team Leader, LPP S.A. Bangladesh<br>Dhaka, Bangladesh<br><a href="mailto:sohel.prsnl@gmail.com">sohel.prsnl@gmail.com</a></p>
+      <nav aria-label="Footer">
+        <a href="/about.html">About</a>
+        <a href="/journey.html">Career</a>
+        <a href="/articles.html">Writing</a>
+        <a href="/projects.html">Projects</a>
+        <a href="/ai-automation.html">Automation</a>
+        <a href="/ai-learning.html">AI Learning</a>
+        <a href="/resources.html">Resources</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/publications.html">Publications</a>
+        <a href="https://www.linkedin.com/in/sohelprsnl/" target="_blank" rel="noopener me">LinkedIn</a>
         <a href="https://github.com/sohelprsnl" target="_blank" rel="noopener me">GitHub</a>
         <a href="https://scholar.google.com/citations?user=A47hFW8AAAAJ&amp;hl=en" target="_blank" rel="noopener me">Google Scholar</a>
         <a href="https://orcid.org/0009-0008-7153-4479" target="_blank" rel="noopener me">ORCID</a>
-      </div>
+      </nav>
     </div>
-    <div class="bottom">
-      <div>&copy; <span id="yr">2026</span> Md. Sohel Rana &middot; sohelprsnl.com<span id="visitorsWrap" hidden data-minus="/pgd-gb-archive/,/pgd-gb-archive/index.html,/pgd-gb-results/,/pgd-gb-results/index.html,/pgdgb-attachment/,/pgdgb-attachment/index.html,/pgdgb-attachment/defense-deck.html,/pgdgb-attachment/industry-attachment-report.html"> &middot; <span id="visitorCount"></span> visitors</span></div>
-      <div>Bangladesh RMG, from the inside.</div>
-    </div>
+    <p class="legal">&copy; 2026 Md. Sohel Rana. Designed and written by me.<span id="visitorsWrap" hidden data-minus="/pgd-gb-archive/,/pgd-gb-archive/index.html,/pgd-gb-results/,/pgd-gb-results/index.html,/pgdgb-attachment/,/pgdgb-attachment/index.html,/pgdgb-attachment/defense-deck.html,/pgdgb-attachment/industry-attachment-report.html"> <span id="visitorCount"></span> visitors.</span><br>
+    Privacy: this site counts page visits with GoatCounter. It sets no cookies and shows no adverts.</p>
   </div>
 </footer>
-
-<script src="motion.js" defer></script>
-<script data-goatcounter="https://msr.goatcounter.com/count" async src="assets/goatcounter.js"></script>
-<script src="assets/visitors.js" defer></script>
+<!-- FOOTER:END -->
+<script src="/assets/site.js" defer></script>
+<script data-goatcounter="https://msr.goatcounter.com/count" async src="/assets/goatcounter.js"></script>
+<script src="/assets/visitors.js" defer></script>
 </body>
 </html>

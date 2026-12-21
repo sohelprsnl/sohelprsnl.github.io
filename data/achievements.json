@@ -2,45 +2,47 @@
   {
     "when": "Season 2026",
     "title": "97% on-time delivery at LPP",
-    "text": "Latest season, across 30+ active suppliers and ~3 million pieces a year, while growing Dhaka office order volume 10% against target.",
-    "link_label": "See the role in full",
+    "text": "Latest season, about 3 million pieces a year across 30+ active suppliers. Dhaka office order volume grew 10% against target in the same period.",
+    "link_label": "See the role",
     "link_url": "journey.html",
     "accent": "a-ops"
   },
   {
-    "when": "2025–26",
-    "title": "8 new vendors sourced and onboarded",
-    "text": "Evaluated and brought into LPP’s Bangladesh supply base across denim, woven bottoms, and accessories, with vendor-sharing strategies to balance capacity across brands.",
+    "when": "2025 to 2026",
+    "title": "8 new vendors onboarded",
+    "text": "Denim, woven bottoms and accessories. I also set up vendor sharing so that capacity is balanced across the brands.",
     "accent": "a-ops"
   },
   {
     "when": "Sep 2026",
-    "title": "Completed the PGD in Garment Business, IBA, University of Dhaka",
-    "text": "CGPA 3.77 and 1st in the batch. Fifteen years of operating experience set against formal business method at the country’s top business school, finishing with a supervised industry attachment at LPP.",
-    "link_label": "See the full programme",
+    "title": "First in batch, PGD in Garment Business",
+    "text": "IBA, University of Dhaka. CGPA 3.77. The programme ended with a supervised industry attachment at LPP.",
+    "link_label": "See the programme",
     "link_url": "resources.html",
     "accent": "a-edu"
   },
   {
-    "when": "2026",
-    "title": "myAi certification track, AiPS and AiAP",
-    "text": "Completed AI for Professional Success on 17-July-2026 and AI Agents for Professional Excellence on 27-November-2026. Both certificates are on the Resources page.",
+    "when": "Jul and Nov 2026",
+    "title": "Two myAi programmes completed, AiPS and AiAP",
+    "text": "AI for Professional Success on 17 July 2026 and AI Agents for Professional Excellence on 27 November 2026. Both certificates are on the Resources page.",
     "link_label": "See the coursework",
     "link_url": "ai-learning.html",
     "accent": "a-ai"
   },
   {
-    "when": "2026",
-    "title": "Built this site and the PGD-GB Batch 11 archive",
-    "text": "Both planned, written and built hands-on with AI tools, no agency and no framework. The archive is the public record of my IBA-SICIP batch: 46 lecturers, 108 dated classes, 3 modules, 30 credits.",
+    "when": "Jun to Jul 2026",
+    "title": "Launched this site and the PGD-GB Batch 11 archive",
+    "text": "The archive is the public record of my IBA-SICIP batch: 46 lecturers, 108 dated classes, 3 modules and 30 credits.",
     "link_label": "Visit the archive",
     "link_url": "https://sohelprsnl.com/pgd-gb-archive/",
     "accent": "a-build"
   },
   {
-    "when": "Ongoing",
-    "title": "RMG Xpress Insights by Sohel, every week",
-    "text": "Read by merchandisers, sourcing managers, and brand-side buyers, alongside a LinkedIn audience of more than 12,000 followers and daily posts.",
-    "accent": "a-write"
+    "when": "Since Dec 2025",
+    "title": "RMG Xpress Insights by Sohel",
+    "text": "A LinkedIn newsletter on sourcing, costing and compliance, alongside regular posts to more than 12,000 followers.",
+    "accent": "a-write",
+    "link_label": "Read past issues",
+    "link_url": "articles.html"
   }
 ]

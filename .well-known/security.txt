@@ -1,6 +1,7 @@
 # Security contact for sohelprsnl.com, RFC 9116
 # Personal professional portfolio. Static site, no user accounts,
-# no payment processing, no data collection.
+# no payment processing, no cookies.
+# Page visits are counted with GoatCounter.
 
 Contact: mailto:sohel.prsnl@gmail.com
 Expires: 2027-08-10T00:00:00.000Z

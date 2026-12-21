@@ -13,17 +13,25 @@ The site is plain HTML on GitHub Pages. Nothing to pay for, nothing to log in to
 |---|---|
 | Newsletter issues | The archive page and the three newest issues on the home page |
 | Publications | The publications page and the count on the home page |
-| Home page numbers | The five big numbers under the photo |
-| Home page achievements | The "Latest achievements" list |
-| Projects | Every project card, in three sections |
+| Home page numbers | The five numbers near the top |
+| Home page achievements | The "Recent results" list |
+| Projects | Every project, in three sections. "Result" is the line under the introduction |
 | AI learning journal | The dated log on AI Learning |
-| AI coursework | The Coursework list on AI Learning. Fill "Console card" to show a course as the dark animated card (counters, path, tags, tiles, rule line). The Details text moves into its drop-down. |
+| AI coursework | The Courses list on AI Learning. Fill "Course facts" to show dates, a summary and the class list. |
 | Certifications and training | The list on Resources |
 
 Counts such as "All 36 issues", "Twelve projects" and the newsletter issue count on the Projects page update by themselves.
 
-Two parts of AI Learning have no form and need a hand edit under "Pages (raw HTML)" when a project is added:
-the "Projects shipped with AI" list and the "How I already use AI" module cards.
+The tool lists on Home, Automation and Resources have no form. Edit them under "Pages (raw HTML)" when you add a tool.
+
+## Menu and footer
+
+The menu and footer are the same on every page. Edit `scripts/menu.html` or `scripts/footer.html` once.
+The list of menu links is in `scripts/build_site.py`, under `MENU`. The build copies them to every page.
+
+## Sitemap dates
+
+The build also updates the page dates in `sitemap.xml`.
 
 ## Everything else: Pages (raw HTML)
 
