@@ -36,6 +36,9 @@ jobs:
           python3 scripts/build_site.py
           python3 scripts/update_sitemap.py
 
+      - name: Check links, ids and titles
+        run: python3 scripts/check_site.py
+
       - name: Commit the rebuilt pages
         run: |
           if git diff --quiet -- '*.html' sitemap.xml; then

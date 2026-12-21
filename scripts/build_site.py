@@ -350,10 +350,9 @@ def build_courses(pages):
 
 # ---------- shared menu and footer ----------
 
-MENU = (("about.html", "About"), ("journey.html", "Career"), ("articles.html", "Writing"),
+MENU = (("about.html", "About"), ("journey.html", "Career"), ("articles.html", "Newsletter"),
         ("projects.html", "Projects"), ("ai-automation.html", "Automation"), ("ai-learning.html", "AI Learning"),
         ("resources.html", "Resources"), ("contact.html", "Contact"))
-SAME_MENU = {"publications.html": "articles.html"}
 
 
 def build_frame(pages):
@@ -362,8 +361,7 @@ def build_frame(pages):
     foot = (ROOT / "scripts/footer.html").read_text(encoding="utf-8").rstrip()
     foot_links = "\n".join(f'        <a href="/{u}">{t}</a>' for u, t in MENU + (("publications.html", "Publications"),))
     for p in pages:
-        here = SAME_MENU.get(p, p)
-        links = "\n".join(f'      <a href="/{u}"{" aria-current=" + chr(34) + "page" + chr(34) if u == here else ""}>{t}</a>'
+        links = "\n".join(f'      <a href="/{u}"{" aria-current=" + chr(34) + "page" + chr(34) if u == p else ""}>{t}</a>'
                           for u, t in MENU)
         pages[p] = fill(pages[p], "MENU", menu.replace("{{links}}", links), 0, p)
         pages[p] = fill(pages[p], "FOOTER", foot.replace("{{links}}", foot_links), 0, p)

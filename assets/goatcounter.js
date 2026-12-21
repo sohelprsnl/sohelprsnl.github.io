@@ -1,5 +1,7 @@
 // GoatCounter: https://www.goatcounter.com
 // This file is released under the ISC license: https://opensource.org/licenses/ISC
+// Changed for sohelprsnl.com, December 2026: the text after "?" in a web address
+// is never sent, for the page or for the site the visitor came from.
 ;(function() {
 	'use strict';
 
@@ -27,7 +29,6 @@
 			e: !!(vars.event || goatcounter.event),
 			s: window.screen.width,
 			b: is_bot(),
-			q: location.search,
 		}
 
 		var rcb, pcb, tcb  // Save callbacks to apply later.
@@ -43,6 +44,7 @@
 		if (rcb) data.r = rcb(data.r)
 		if (tcb) data.t = tcb(data.t)
 		if (pcb) data.p = pcb(data.p)
+		if (typeof(data.r) === 'string') data.r = data.r.split(/[?#]/)[0]
 		return data
 	}
 
@@ -96,7 +98,7 @@
 			if (a.hostname.replace(/^www\./, '') === location.hostname.replace(/^www\./, ''))
 				loc = a
 		}
-		return (loc.pathname + loc.search) || '/'
+		return loc.pathname || '/'
 	}
 
 	// Run function after DOM is loaded.

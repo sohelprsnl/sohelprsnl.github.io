@@ -44,7 +44,8 @@ The build rewrites those from the data files, so edits there are lost.
 
 1. Open the repo on GitHub and click the Actions tab.
 2. The latest "Build site from data" run should have a green tick.
-3. A red cross means a data error. Open the run; the last line names the file and the item.
+3. A red cross means a data error, a broken link or a repeated id. Open the run; the last lines name the file and the item.
+4. For edits made in the forms, the live pages stay as they were until you fix it. If you edit an .html file directly, the page goes live anyway and the red cross is your warning.
    The live site is unchanged until you fix it and save again.
 
 ## On a computer, without the form
