@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KPI Pulse for Merchandising Management</title>
@@ -1665,7 +1664,7 @@ var W_PERF  = [2,30,14,12,12,12,14,15,12,12,12,13,13,13,13,13];
 /* One title system for the nine KPI sheets: the tab name in the band, then
    one subtitle line = what the sheet is | as of | which filters it follows. */
 function sheetHead(g, name, cols, what, follows, lines){
-  setCell(g, 1, B, '  DEMO SOURCING OFFICE   |   ' + name, {s:'title', merge:[1, cols]});
+  setCell(g, 1, B, '  DEMO BANGLADESH   |   ' + name, {s:'title', merge:[1, cols]});
   setRowH(g, 1, 30);
   setCell(g, 2, B, '  ' + what + '   |   As of ' + fmtDMY(TODAY) + '   |   ' + follows,
     {s:'sub', merge:[1, cols]});
@@ -1687,7 +1686,7 @@ function heroBands(g, title, sub, lines){
    ========================================================================== */
 function sheetExec(M){
   var KP = M.K, g = newGrid('EXEC DASHBOARD', W_EXEC), i;
-  setCell(g, 1, B, '  DEMO SOURCING OFFICE   |   KPI PULSE FOR MERCHANDISING MANAGEMENT',
+  setCell(g, 1, B, '  DEMO BANGLADESH   |   KPI PULSE FOR MERCHANDISING MANAGEMENT',
     {s:'titleBig', merge:[1,18]});
   setRowH(g, 1, 30);
   setCell(g, 2, B, '  Source: ' + M.fileName + '   |   As of: ' + fmtDMY(TODAY) +
@@ -1726,7 +1725,7 @@ function sheetExec(M){
     [17,'CRITICAL ORDERS','EX-FACTORY OVERDUE','SHIPMENT RISK (DUE 14D)','PENDING VESSEL BOOKING',
         KP.CRITICAL, KP.EXF_OVERDUE, KP.SHIP_RISK, KP.PEND_VESSEL,
         '#,##0','#,##0','#,##0','#,##0', 'a','a','w','a'],
-    [20,'PENDING FABRIC IN-SOL','PENDING PP APPROVAL','PENDING SEWING START','PENDING SHIPMENT SAMPLE',
+    [20,'PENDING FABRIC IN-HOUSE','PENDING PP APPROVAL','PENDING SEWING START','PENDING SHIPMENT SAMPLE',
         KP.PEND_FABIN, KP.PEND_PP, KP.PEND_SEW, KP.PEND_SMP,
         '#,##0','#,##0','#,##0','#,##0', 'a','a','a','a']
   ];
@@ -3455,15 +3454,17 @@ function nfmt(v, f){
   if(!f) return String(v);
   var sign = '', n = v;
   if(f.charAt(0) === '+'){ if(v > 0) sign = '+'; f = f.slice(1) }
+  /* 1,000,000 and above show as 1.78M (quantity, volume, FOB value). Excel exports keep full numbers. */
+  var M = Math.abs(n) >= 1e6 ? (Math.abs(n) / 1e6).toFixed(2) + 'M' : null;
   switch(f){
-    case '#,##0':      return sign + NF0.format(Math.round(n));
+    case '#,##0':      if(M) return (n < 0 ? '-' : sign) + M; return sign + NF0.format(Math.round(n));
     case '#,##0.00':   return sign + n.toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2});
-    case '$#,##0':     return (n < 0 ? '-' : sign) + '$' + NF0.format(Math.abs(Math.round(n)));
+    case '$#,##0':     if(M) return (n < 0 ? '-' : sign) + '$' + M; return (n < 0 ? '-' : sign) + '$' + NF0.format(Math.abs(Math.round(n)));
     case '$#,##0.00':  return (n < 0 ? '-' : sign) + '$' + Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2});
     case '0.0%':       return sign + (n * 100).toFixed(1) + '%';
     case '0%':         return sign + Math.round(n * 100) + '%';
     case '0':          return sign + String(Math.round(n));
-    default:           return sign + NF0.format(n);
+    default:           if(M) return (n < 0 ? '-' : sign) + M; return sign + NF0.format(n);
   }
 }
 
@@ -5767,7 +5768,7 @@ function picksBlock(g, M, r0){
 /* ==========================================================================
    Part 6 - the input format, shown on the front page and downloadable
 
-   Everything here is read from the production follow-up workbook: the 42
+   Everything here is read from the Follow-up Sohel.xlsx: the 42
    headers, the allowed values the model keeps on _CALC, the nine plan-date
    formulas and the ORDER STATUS ladder that the Running Orders sheet carries,
    and one real order from each sheet.
@@ -5924,7 +5925,7 @@ function downloadTemplate(){
     var sheets = [run, ship, lists];
     nameSheets(sheets);
     packWorkbook(sheets, {freezeLast: 0}).then(function(bytes){
-      saveXlsx(bytes, 'LPP_Order_Input_Template.xlsx');
+      saveXlsx(bytes, 'Order_Input_Template.xlsx');
       if(b){ b.disabled = false; b.textContent = was }
       toast('Template saved · ' + Math.round(bytes.length / 1024) + ' KB');
     }).catch(function(err){
